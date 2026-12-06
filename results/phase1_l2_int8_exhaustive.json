@@ -1,0 +1,169 @@
+{
+  "timestamp": "2026-12-06T08:24:28Z",
+  "l2_hierarchy_graph_batched": [
+    {
+      "buffer_kb": 32,
+      "working_set_mb": 0.062,
+      "latency_us": 6.22,
+      "bandwidth_gbs": 10.54
+    },
+    {
+      "buffer_kb": 64,
+      "working_set_mb": 0.125,
+      "latency_us": 6.31,
+      "bandwidth_gbs": 20.78
+    },
+    {
+      "buffer_kb": 128,
+      "working_set_mb": 0.25,
+      "latency_us": 6.38,
+      "bandwidth_gbs": 41.08
+    },
+    {
+      "buffer_kb": 256,
+      "working_set_mb": 0.5,
+      "latency_us": 6.61,
+      "bandwidth_gbs": 79.37
+    },
+    {
+      "buffer_kb": 512,
+      "working_set_mb": 1.0,
+      "latency_us": 7.4,
+      "bandwidth_gbs": 141.69
+    },
+    {
+      "buffer_kb": 1024,
+      "working_set_mb": 2.0,
+      "latency_us": 8.92,
+      "bandwidth_gbs": 235.12
+    },
+    {
+      "buffer_kb": 2048,
+      "working_set_mb": 4.0,
+      "latency_us": 11.44,
+      "bandwidth_gbs": 366.6
+    },
+    {
+      "buffer_kb": 3072,
+      "working_set_mb": 6.0,
+      "latency_us": 13.42,
+      "bandwidth_gbs": 468.67
+    },
+    {
+      "buffer_kb": 4096,
+      "working_set_mb": 8.0,
+      "latency_us": 15.31,
+      "bandwidth_gbs": 547.8
+    },
+    {
+      "buffer_kb": 6144,
+      "working_set_mb": 12.0,
+      "latency_us": 18.31,
+      "bandwidth_gbs": 687.35
+    },
+    {
+      "buffer_kb": 8192,
+      "working_set_mb": 16.0,
+      "latency_us": 21.63,
+      "bandwidth_gbs": 775.72
+    },
+    {
+      "buffer_kb": 12288,
+      "working_set_mb": 24.0,
+      "latency_us": 32.24,
+      "bandwidth_gbs": 780.52
+    },
+    {
+      "buffer_kb": 16384,
+      "working_set_mb": 32.0,
+      "latency_us": 60.4,
+      "bandwidth_gbs": 555.57
+    },
+    {
+      "buffer_kb": 24576,
+      "working_set_mb": 48.0,
+      "latency_us": 82.45,
+      "bandwidth_gbs": 610.45
+    },
+    {
+      "buffer_kb": 32768,
+      "working_set_mb": 64.0,
+      "latency_us": 105.52,
+      "bandwidth_gbs": 635.98
+    },
+    {
+      "buffer_kb": 49152,
+      "working_set_mb": 96.0,
+      "latency_us": 152.71,
+      "bandwidth_gbs": 659.2
+    },
+    {
+      "buffer_kb": 65536,
+      "working_set_mb": 128.0,
+      "latency_us": 199.27,
+      "bandwidth_gbs": 673.56
+    },
+    {
+      "buffer_kb": 131072,
+      "working_set_mb": 256.0,
+      "latency_us": 395.14,
+      "bandwidth_gbs": 679.34
+    },
+    {
+      "buffer_kb": 262144,
+      "working_set_mb": 512.0,
+      "latency_us": 767.07,
+      "bandwidth_gbs": 699.89
+    }
+  ],
+  "int8_gemm": {
+    "torch_int_mm": [
+      {
+        "M": 1024,
+        "N": 1024,
+        "K": 1024,
+        "ms": 3.8991,
+        "tops": 0.55
+      },
+      {
+        "M": 2048,
+        "N": 2048,
+        "K": 2048,
+        "ms": 30.6137,
+        "tops": 0.56
+      },
+      {
+        "M": 4096,
+        "N": 4096,
+        "K": 4096,
+        "ms": 238.5213,
+        "tops": 0.58
+      },
+      {
+        "M": 8192,
+        "N": 8192,
+        "K": 8192,
+        "ms": 2202.2822,
+        "tops": 0.5
+      }
+    ],
+    "vllm_cutlass_scaled_mm": [],
+    "notes": [
+      "vllm cutlass_scaled_mm INT8 probe: AttributeError: '_OpNamespace' '_C' object has no attribute 'cutlass_scaled_mm'"
+    ]
+  },
+  "exhaustive_65536_audit": {
+    "bf16": {
+      "total_finite_patterns_tested": 65280,
+      "differing_values_vs_fp32_ref": 512,
+      "max_abs_error": 0.03125,
+      "unexpected_nans": false
+    },
+    "fp16": {
+      "total_finite_patterns_tested": 63488,
+      "differing_values_vs_fp32_ref": 1,
+      "max_abs_error": 0.0001220703125,
+      "unexpected_nans": false
+    }
+  }
+}

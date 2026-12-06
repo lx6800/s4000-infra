@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-12-06T08:28:51Z",
+  "ops_per_graph": 16,
+  "max_captured": 2600,
+  "failure": null,
+  "milestones": [
+    {
+      "active_graphs": 200,
+      "capture_ms_per_graph": 9.604,
+      "vram_delta_mib": 304.2,
+      "replay_newest48_ms": 11.53,
+      "replay_oldest48_ms": 11.371
+    },
+    {
+      "active_graphs": 400,
+      "capture_ms_per_graph": 0.512,
+      "vram_delta_mib": 405.2,
+      "replay_newest48_ms": 11.384,
+      "replay_oldest48_ms": 11.386
+    },
+    {
+      "active_graphs": 600,
+      "capture_ms_per_graph": 0.534,
+      "vram_delta_mib": 508.4,
+      "replay_newest48_ms": 11.425,
+      "replay_oldest48_ms": 11.422
+    },
+    {
+      "active_graphs": 800,
+      "capture_ms_per_graph": 0.598,
+      "vram_delta_mib": 609.4,
+      "replay_newest48_ms": 11.382,
+      "replay_oldest48_ms": 11.346
+    },
+    {
+      "active_graphs": 1000,
+      "capture_ms_per_graph": 0.617,
+      "vram_delta_mib": 712.6,
+      "replay_newest48_ms": 11.446,
+      "replay_oldest48_ms": 11.345
+    },
+    {
+      "active_graphs": 1200,
+      "capture_ms_per_graph": 0.633,
+      "vram_delta_mib": 813.6,
+      "replay_newest48_ms": 11.394,
+      "replay_oldest48_ms": 11.39
+    },
+    {
+      "active_graphs": 1400,
+      "capture_ms_per_graph": 0.597,
+      "vram_delta_mib": 914.6,
+      "replay_newest48_ms": 11.432,
+      "replay_oldest48_ms": 11.365
+    },
+    {
+      "active_graphs": 1600,
+      "capture_ms_per_graph": 0.612,
+      "vram_delta_mib": 1017.8,
+      "replay_newest48_ms": 11.368,
+      "replay_oldest48_ms": 11.365
+    },
+    {
+      "active_graphs": 1800,
+      "capture_ms_per_graph": 0.601,
+      "vram_delta_mib": 1118.8,
+      "replay_newest48_ms": 11.384,
+      "replay_oldest48_ms": 11.37
+    },
+    {
+      "active_graphs": 2000,
+      "capture_ms_per_graph": 0.607,
+      "vram_delta_mib": 1222.0,
+      "replay_newest48_ms": 11.372,
+      "replay_oldest48_ms": 11.354
+    },
+    {
+      "active_graphs": 2200,
+      "capture_ms_per_graph": 0.612,
+      "vram_delta_mib": 1323.0,
+      "replay_newest48_ms": 11.442,
+      "replay_oldest48_ms": 11.348
+    },
+    {
+      "active_graphs": 2400,
+      "capture_ms_per_graph": 0.607,
+      "vram_delta_mib": 1424.0,
+      "replay_newest48_ms": 11.424,
+      "replay_oldest48_ms": 11.337
+    },
+    {
+      "active_graphs": 2600,
+      "capture_ms_per_graph": 0.637,
+      "vram_delta_mib": 1527.2,
+      "replay_newest48_ms": 11.443,
+      "replay_oldest48_ms": 11.361
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-12-06T08:14:27Z",
+  "pcie_dma_gemm_overlap": [
+    {
+      "mode": "gemm_4096_bf16 + pcie_h2d_128MB",
+      "gemm_iters": 20,
+      "dma_reps": 14,
+      "solo_gemm_ms": 35.98,
+      "solo_dma_ms": 34.76,
+      "serial_sum_ms": 70.73,
+      "concurrent_ms": 35.11,
+      "overlap_efficiency_pct": 102.5,
+      "slowdown_vs_ideal": 0.976
+    },
+    {
+      "mode": "gemm_4096_bf16 + pcie_d2h_128MB",
+      "gemm_iters": 20,
+      "dma_reps": 15,
+      "solo_gemm_ms": 35.98,
+      "solo_dma_ms": 35.88,
+      "serial_sum_ms": 71.86,
+      "concurrent_ms": 36.2,
+      "overlap_efficiency_pct": 99.4,
+      "slowdown_vs_ideal": 1.006
+    }
+  ],
+  "mccl_gemm_overlap_4gpu_intra_mpb": [
+    {
+      "world_size": 4,
+      "device_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "comm_mb": 16,
+      "gemm_iters": 20,
+      "comm_iters": 10,
+      "solo_gemm_ms": 35.49,
+      "solo_allreduce_ms": 32.15,
+      "serial_sum_ms": 67.64,
+      "concurrent_ms": 66.49,
+      "overlap_efficiency_pct": 3.6,
+      "slowdown_vs_ideal": 1.873
+    },
+    {
+      "world_size": 4,
+      "device_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "comm_mb": 64,
+      "gemm_iters": 20,
+      "comm_iters": 10,
+      "solo_gemm_ms": 35.61,
+      "solo_allreduce_ms": 122.73,
+      "serial_sum_ms": 158.34,
+      "concurrent_ms": 157.58,
+      "overlap_efficiency_pct": 2.2,
+      "slowdown_vs_ideal": 1.284
+    }
+  ],
+  "mccl_gemm_overlap_8gpu_full": [
+    {
+      "world_size": 8,
+      "device_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "comm_mb": 16,
+      "gemm_iters": 20,
+      "comm_iters": 10,
+      "solo_gemm_ms": 35.84,
+      "solo_allreduce_ms": 51.61,
+      "serial_sum_ms": 87.45,
+      "concurrent_ms": 86.56,
+      "overlap_efficiency_pct": 2.5,
+      "slowdown_vs_ideal": 1.677
+    },
+    {
+      "world_size": 8,
+      "device_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "comm_mb": 64,
+      "gemm_iters": 20,
+      "comm_iters": 10,
+      "solo_gemm_ms": 35.75,
+      "solo_allreduce_ms": 201.08,
+      "serial_sum_ms": 236.83,
+      "concurrent_ms": 236.2,
+      "overlap_efficiency_pct": 1.8,
+      "slowdown_vs_ideal": 1.175
+    }
+  ]
+}

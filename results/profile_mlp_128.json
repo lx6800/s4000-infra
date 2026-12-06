@@ -1,0 +1,128 @@
+{
+  "device": "musa:0",
+  "tokens": 128,
+  "hidden_size": 5120,
+  "top_kernels": [
+    {
+      "name": "musa_asm_bf16bf16gemm_nn_tc_128_128x64_epilogue",
+      "count": 10,
+      "self_device_time_us": 11836.11,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::unary::kernel_unary<__mt_bfloat16, musa::dnn::unary::CastOp, float, float, __mt_bfloat16, 128>(float*, __mt_bfloat16 const*, unsigned long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 10,
+      "self_device_time_us": 8595.82,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::(anonymous namespace)::CopyLastContiguousKernel<8, short, true, musa::dnn::DeviceTensor<unsigned int, musa::dnn::FastDivmodU32>, short, 128>(musa::dnn::DeviceTensor<unsigned int, musa::dnn::FastDivmodU32>, musa::dnn::DeviceTensor<unsigned int, musa::dnn::FastDivmodU32>, long, long, long, long, long, long)",
+      "count": 5,
+      "self_device_time_us": 5792.6,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::binary::kernel_binary<__mt_bfloat16, musa::dnn::binary::MulOp, float, __mt_bfloat16, __mt_bfloat16, 128>(__mt_bfloat16*, __mt_bfloat16 const*, __mt_bfloat16 const*, long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 5,
+      "self_device_time_us": 5792.6,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::binary::kernel_binary_mid_align_right_broadcast_one_dim<float, musa::dnn::binary::MulOp, float, float, float, 4, 128>(float*, float*, float*, long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float, musa::dnn::FastDivmodU32, long, long)",
+      "count": 5,
+      "self_device_time_us": 5377.68,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::unary::kernel_unary<float, musa::dnn::unary::RsqrtOp, float, float, float, 128>(float*, float const*, unsigned long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 5,
+      "self_device_time_us": 5372.17,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::unary::kernel_unary_input_last_contig<__mt_bfloat16, musa::dnn::unary::SiluOp, float, musa::dnn::DeviceTensor<unsigned int, musa::dnn::FastDivmodU32>, __mt_bfloat16, double, 128>(__mt_bfloat16*, musa::dnn::DeviceTensor<unsigned int, musa::dnn::FastDivmodU32>, unsigned int __vector(4), unsigned long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float, long, long)",
+      "count": 5,
+      "self_device_time_us": 5313.4,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::binary::kernel_binary_last_align_right_broadcast_one_dim<float, musa::dnn::binary::MulOp, float, float, float, 4, 128>(float*, float*, float*, long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float, long, unsigned int, musa::dnn::FastDivmodU32, long, long)",
+      "count": 5,
+      "self_device_time_us": 5296.78,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::unary::kernel_unary<float, musa::dnn::unary::CastOp, float, __mt_bfloat16, float, 128>(__mt_bfloat16*, float const*, unsigned long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 5,
+      "self_device_time_us": 5291.41,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::unary::kernel_unary<float, musa::dnn::unary::PowOp, float, float, double, 128>(float*, float const*, unsigned long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 5,
+      "self_device_time_us": 4559.0,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::binary::kernel_binary<__mt_bfloat16, musa::dnn::binary::AddOp, float, __mt_bfloat16, __mt_bfloat16, 128>(__mt_bfloat16*, __mt_bfloat16 const*, __mt_bfloat16 const*, long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 5,
+      "self_device_time_us": 4555.13,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::reduce_column::ReduceColumnShflKernel<float, float, float, musa::dnn::ReduceType<float, (musa::dnn::ReduceImplType)0>, musa::dnn::ReduceOp<float, float, float, musa::dnn::ReduceType<float, (musa::dnn::ReduceImplType)0>, (musa::dnn::ReduceMode)3>, (musa::dnn::ReduceMode)3, 1024, 1, 4, false>(float*, float*, float*, float const*, long, int, musa::dnn::ReduceOp<float, float, float, musa::dnn::ReduceType<float, (musa::dnn::ReduceImplType)0>, (musa::dnn::ReduceMode)3>)",
+      "count": 5,
+      "self_device_time_us": 4056.98,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "void musa::dnn::unary::kernel_unary<float, musa::dnn::unary::AddOp, float, float, double, 128>(float*, float const*, unsigned long, float, float, void const*, void const*, musa::dnn::ParamType, musa::dnn::ParamType, float, float, float)",
+      "count": 5,
+      "self_device_time_us": 4041.69,
+      "self_cpu_time_us": 0.0
+    },
+    {
+      "name": "aten::add",
+      "count": 10,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 351.47
+    },
+    {
+      "name": "musaLaunchKernel",
+      "count": 75,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 382.13
+    },
+    {
+      "name": "aten::to",
+      "count": 25,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 30.99
+    },
+    {
+      "name": "aten::_to_copy",
+      "count": 25,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 98.29
+    },
+    {
+      "name": "aten::empty_strided",
+      "count": 25,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 144.24
+    },
+    {
+      "name": "aten::copy_",
+      "count": 30,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 485.92
+    },
+    {
+      "name": "aten::_copy_from",
+      "count": 20,
+      "self_device_time_us": 0.0,
+      "self_cpu_time_us": 285.86
+    }
+  ],
+  "table": "-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n        musa_asm_bf16bf16gemm_nn_tc_128_128x64_epilogue         0.00%       0.000us         0.00%       0.000us       0.000us      11.836ms        15.60%      11.836ms       1.184ms            10  \nvoid musa::dnn::unary::kernel_unary<__mt_bfloat16, m...         0.00%       0.000us         0.00%       0.000us       0.000us       8.596ms        11.33%       8.596ms     859.582us            10  \nvoid musa::dnn::(anonymous namespace)::CopyLastConti...         0.00%       0.000us         0.00%       0.000us       0.000us       5.793ms         7.63%       5.793ms       1.159ms             5  \nvoid musa::dnn::binary::kernel_binary<__mt_bfloat16,...         0.00%       0.000us         0.00%       0.000us       0.000us       5.793ms         7.63%       5.793ms       1.159ms             5  \nvoid musa::dnn::binary::kernel_binary_mid_align_righ...         0.00%       0.000us         0.00%       0.000us       0.000us       5.378ms         7.09%       5.378ms       1.076ms             5  \nvoid musa::dnn::unary::kernel_unary<float, musa::dnn...         0.00%       0.000us         0.00%       0.000us       0.000us       5.372ms         7.08%       5.372ms       1.074ms             5  \nvoid musa::dnn::unary::kernel_unary_input_last_conti...         0.00%       0.000us         0.00%       0.000us       0.000us       5.313ms         7.00%       5.313ms       1.063ms             5  \nvoid musa::dnn::binary::kernel_binary_last_align_rig...         0.00%       0.000us         0.00%       0.000us       0.000us       5.297ms         6.98%       5.297ms       1.059ms             5  \nvoid musa::dnn::unary::kernel_unary<float, musa::dnn...         0.00%       0.000us         0.00%       0.000us       0.000us       5.291ms         6.97%       5.291ms       1.058ms             5  \nvoid musa::dnn::unary::kernel_unary<float, musa::dnn...         0.00%       0.000us         0.00%       0.000us       0.000us       4.559ms         6.01%       4.559ms     911.799us             5  \nvoid musa::dnn::binary::kernel_binary<__mt_bfloat16,...         0.00%       0.000us         0.00%       0.000us       0.000us       4.555ms         6.00%       4.555ms     911.027us             5  \nvoid musa::dnn::reduce_column::ReduceColumnShflKerne...         0.00%       0.000us         0.00%       0.000us       0.000us       4.057ms         5.35%       4.057ms     811.397us             5  \nvoid musa::dnn::unary::kernel_unary<float, musa::dnn...         0.00%       0.000us         0.00%       0.000us       0.000us       4.042ms         5.33%       4.042ms     808.338us             5  \n                                              aten::add         4.37%     351.468us         6.25%     502.527us      50.253us       0.000us         0.00%       0.000us       0.000us            10  \n                                       musaLaunchKernel         4.75%     382.132us         4.75%     382.132us       5.095us       0.000us         0.00%       0.000us       0.000us            75  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \nSelf CPU time total: 8.041ms\nSelf CUDA time total: 75.881ms\n"
+}

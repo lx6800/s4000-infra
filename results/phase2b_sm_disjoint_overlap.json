@@ -1,0 +1,56 @@
+[
+  {
+    "num_compute_ctas": 16,
+    "free_mps_approx": 40,
+    "solo_compute_ms": 50.83,
+    "solo_mccl_32mb_x6_ms": 37.01,
+    "concurrent_ms": 87.66,
+    "overlap_efficiency_pct": 0.5,
+    "speedup_vs_serial": 1.002
+  },
+  {
+    "num_compute_ctas": 28,
+    "free_mps_approx": 28,
+    "solo_compute_ms": 50.83,
+    "solo_mccl_32mb_x6_ms": 37.01,
+    "concurrent_ms": 87.65,
+    "overlap_efficiency_pct": 0.5,
+    "speedup_vs_serial": 1.002
+  },
+  {
+    "num_compute_ctas": 40,
+    "free_mps_approx": 16,
+    "solo_compute_ms": 51.05,
+    "solo_mccl_32mb_x6_ms": 37.01,
+    "concurrent_ms": 87.76,
+    "overlap_efficiency_pct": 0.8,
+    "speedup_vs_serial": 1.003
+  },
+  {
+    "num_compute_ctas": 48,
+    "free_mps_approx": 8,
+    "solo_compute_ms": 50.86,
+    "solo_mccl_32mb_x6_ms": 37.01,
+    "concurrent_ms": 87.97,
+    "overlap_efficiency_pct": -0.3,
+    "speedup_vs_serial": 0.999
+  },
+  {
+    "num_compute_ctas": 56,
+    "free_mps_approx": 0,
+    "solo_compute_ms": 50.84,
+    "solo_mccl_32mb_x6_ms": 37.01,
+    "concurrent_ms": 87.68,
+    "overlap_efficiency_pct": 0.4,
+    "speedup_vs_serial": 1.002
+  },
+  {
+    "num_compute_ctas": 112,
+    "free_mps_approx": 0,
+    "solo_compute_ms": 50.82,
+    "solo_mccl_32mb_x6_ms": 37.01,
+    "concurrent_ms": 87.67,
+    "overlap_efficiency_pct": 0.4,
+    "speedup_vs_serial": 1.002
+  }
+]

@@ -1,0 +1,821 @@
+{
+  "timestamp": "2026-12-06T08:08:07Z",
+  "device": "musa:0",
+  "gpu_name": "MTT S4000",
+  "arch": "mp_22",
+  "multi_processor_count": 56,
+  "memory_hierarchy": [
+    {
+      "buffer_kb": 16,
+      "working_set_mb": 0.0312,
+      "latency_ms": 0.00924,
+      "bandwidth_gbs": 3.55
+    },
+    {
+      "buffer_kb": 32,
+      "working_set_mb": 0.0625,
+      "latency_ms": 0.00926,
+      "bandwidth_gbs": 7.08
+    },
+    {
+      "buffer_kb": 64,
+      "working_set_mb": 0.125,
+      "latency_ms": 0.00927,
+      "bandwidth_gbs": 14.14
+    },
+    {
+      "buffer_kb": 128,
+      "working_set_mb": 0.25,
+      "latency_ms": 0.00934,
+      "bandwidth_gbs": 28.07
+    },
+    {
+      "buffer_kb": 256,
+      "working_set_mb": 0.5,
+      "latency_ms": 0.01152,
+      "bandwidth_gbs": 45.49
+    },
+    {
+      "buffer_kb": 512,
+      "working_set_mb": 1.0,
+      "latency_ms": 0.01246,
+      "bandwidth_gbs": 84.18
+    },
+    {
+      "buffer_kb": 1024,
+      "working_set_mb": 2.0,
+      "latency_ms": 0.01358,
+      "bandwidth_gbs": 154.46
+    },
+    {
+      "buffer_kb": 2048,
+      "working_set_mb": 4.0,
+      "latency_ms": 0.01592,
+      "bandwidth_gbs": 263.5
+    },
+    {
+      "buffer_kb": 4096,
+      "working_set_mb": 8.0,
+      "latency_ms": 0.08576,
+      "bandwidth_gbs": 97.81
+    },
+    {
+      "buffer_kb": 8192,
+      "working_set_mb": 16.0,
+      "latency_ms": 0.08455,
+      "bandwidth_gbs": 198.43
+    },
+    {
+      "buffer_kb": 12288,
+      "working_set_mb": 24.0,
+      "latency_ms": 0.08279,
+      "bandwidth_gbs": 303.98
+    },
+    {
+      "buffer_kb": 16384,
+      "working_set_mb": 32.0,
+      "latency_ms": 0.10174,
+      "bandwidth_gbs": 329.81
+    },
+    {
+      "buffer_kb": 24576,
+      "working_set_mb": 48.0,
+      "latency_ms": 0.12011,
+      "bandwidth_gbs": 419.03
+    },
+    {
+      "buffer_kb": 32768,
+      "working_set_mb": 64.0,
+      "latency_ms": 0.14416,
+      "bandwidth_gbs": 465.52
+    },
+    {
+      "buffer_kb": 65536,
+      "working_set_mb": 128.0,
+      "latency_ms": 0.23694,
+      "bandwidth_gbs": 566.47
+    },
+    {
+      "buffer_kb": 131072,
+      "working_set_mb": 256.0,
+      "latency_ms": 0.42245,
+      "bandwidth_gbs": 635.43
+    },
+    {
+      "buffer_kb": 262144,
+      "working_set_mb": 512.0,
+      "latency_ms": 0.79474,
+      "bandwidth_gbs": 675.53
+    },
+    {
+      "buffer_kb": 524288,
+      "working_set_mb": 1024.0,
+      "latency_ms": 1.54194,
+      "bandwidth_gbs": 696.36
+    }
+  ],
+  "gemm_peak": [
+    {
+      "dtype": "fp32",
+      "M": 1024,
+      "N": 1024,
+      "K": 1024,
+      "latency_ms": 0.2683,
+      "tflops": 8.0
+    },
+    {
+      "dtype": "fp32",
+      "M": 2048,
+      "N": 2048,
+      "K": 2048,
+      "latency_ms": 1.2947,
+      "tflops": 13.27
+    },
+    {
+      "dtype": "fp32",
+      "M": 4096,
+      "N": 4096,
+      "K": 4096,
+      "latency_ms": 9.0272,
+      "tflops": 15.23
+    },
+    {
+      "dtype": "fp32",
+      "M": 8192,
+      "N": 8192,
+      "K": 8192,
+      "latency_ms": 68.1116,
+      "tflops": 16.14
+    },
+    {
+      "dtype": "tf32",
+      "M": 1024,
+      "N": 1024,
+      "K": 1024,
+      "latency_ms": 0.2989,
+      "tflops": 7.19
+    },
+    {
+      "dtype": "tf32",
+      "M": 2048,
+      "N": 2048,
+      "K": 2048,
+      "latency_ms": 1.2619,
+      "tflops": 13.61
+    },
+    {
+      "dtype": "tf32",
+      "M": 4096,
+      "N": 4096,
+      "K": 4096,
+      "latency_ms": 9.0361,
+      "tflops": 15.21
+    },
+    {
+      "dtype": "tf32",
+      "M": 8192,
+      "N": 8192,
+      "K": 8192,
+      "latency_ms": 69.131,
+      "tflops": 15.9
+    },
+    {
+      "dtype": "fp16",
+      "M": 1024,
+      "N": 1024,
+      "K": 1024,
+      "latency_ms": 0.1076,
+      "tflops": 19.95
+    },
+    {
+      "dtype": "fp16",
+      "M": 2048,
+      "N": 2048,
+      "K": 2048,
+      "latency_ms": 0.3994,
+      "tflops": 43.01
+    },
+    {
+      "dtype": "fp16",
+      "M": 4096,
+      "N": 4096,
+      "K": 4096,
+      "latency_ms": 1.9035,
+      "tflops": 72.2
+    },
+    {
+      "dtype": "fp16",
+      "M": 8192,
+      "N": 8192,
+      "K": 8192,
+      "latency_ms": 14.3157,
+      "tflops": 76.8
+    },
+    {
+      "dtype": "bf16",
+      "M": 1024,
+      "N": 1024,
+      "K": 1024,
+      "latency_ms": 0.1007,
+      "tflops": 21.33
+    },
+    {
+      "dtype": "bf16",
+      "M": 2048,
+      "N": 2048,
+      "K": 2048,
+      "latency_ms": 0.376,
+      "tflops": 45.69
+    },
+    {
+      "dtype": "bf16",
+      "M": 4096,
+      "N": 4096,
+      "K": 4096,
+      "latency_ms": 1.8811,
+      "tflops": 73.06
+    },
+    {
+      "dtype": "bf16",
+      "M": 8192,
+      "N": 8192,
+      "K": 8192,
+      "latency_ms": 14.2141,
+      "tflops": 77.35
+    }
+  ],
+  "gemm_m_sweep": [
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 1,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 1.0,
+      "latency_ms": 0.1754,
+      "tflops": 0.3,
+      "effective_bw_gbs": 299.02
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 2,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 2.0,
+      "latency_ms": 0.1565,
+      "tflops": 0.67,
+      "effective_bw_gbs": 335.31
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 4,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 3.99,
+      "latency_ms": 0.2171,
+      "tflops": 0.97,
+      "effective_bw_gbs": 241.93
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 8,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 7.98,
+      "latency_ms": 0.2168,
+      "tflops": 1.93,
+      "effective_bw_gbs": 242.53
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 16,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 15.9,
+      "latency_ms": 0.2175,
+      "tflops": 3.86,
+      "effective_bw_gbs": 242.57
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 32,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 31.6,
+      "latency_ms": 0.2134,
+      "tflops": 7.86,
+      "effective_bw_gbs": 248.79
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 64,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 62.44,
+      "latency_ms": 0.219,
+      "tflops": 15.32,
+      "effective_bw_gbs": 245.39
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 128,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 121.9,
+      "latency_ms": 0.2146,
+      "tflops": 31.28,
+      "effective_bw_gbs": 256.57
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 256,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 232.73,
+      "latency_ms": 0.249,
+      "tflops": 53.9,
+      "effective_bw_gbs": 231.61
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 512,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 426.67,
+      "latency_ms": 0.5107,
+      "tflops": 52.56,
+      "effective_bw_gbs": 123.19
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 1024,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 731.43,
+      "latency_ms": 0.792,
+      "tflops": 67.79,
+      "effective_bw_gbs": 92.68
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 2048,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 1137.78,
+      "latency_ms": 1.4296,
+      "tflops": 75.11,
+      "effective_bw_gbs": 66.01
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "bf16",
+      "M": 4096,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 1575.38,
+      "latency_ms": 2.8126,
+      "tflops": 76.35,
+      "effective_bw_gbs": 48.47
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 1,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 1.0,
+      "latency_ms": 0.1829,
+      "tflops": 0.29,
+      "effective_bw_gbs": 286.69
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 2,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 2.0,
+      "latency_ms": 0.156,
+      "tflops": 0.67,
+      "effective_bw_gbs": 336.25
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 4,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 3.99,
+      "latency_ms": 0.2163,
+      "tflops": 0.97,
+      "effective_bw_gbs": 242.82
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 8,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 7.98,
+      "latency_ms": 0.2153,
+      "tflops": 1.95,
+      "effective_bw_gbs": 244.23
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 16,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 15.9,
+      "latency_ms": 0.2178,
+      "tflops": 3.85,
+      "effective_bw_gbs": 242.19
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 32,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 31.6,
+      "latency_ms": 0.2142,
+      "tflops": 7.83,
+      "effective_bw_gbs": 247.83
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 64,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 62.44,
+      "latency_ms": 0.2197,
+      "tflops": 15.28,
+      "effective_bw_gbs": 244.65
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 128,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 121.9,
+      "latency_ms": 0.2182,
+      "tflops": 30.75,
+      "effective_bw_gbs": 252.25
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 256,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 232.73,
+      "latency_ms": 0.2505,
+      "tflops": 53.58,
+      "effective_bw_gbs": 230.21
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 512,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 426.67,
+      "latency_ms": 0.5122,
+      "tflops": 52.41,
+      "effective_bw_gbs": 122.84
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 1024,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 731.43,
+      "latency_ms": 0.8008,
+      "tflops": 67.04,
+      "effective_bw_gbs": 91.65
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 2048,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 1137.78,
+      "latency_ms": 1.4488,
+      "tflops": 74.11,
+      "effective_bw_gbs": 65.14
+    },
+    {
+      "shape": "qwen_proj_5120x5120",
+      "dtype": "fp16",
+      "M": 4096,
+      "N": 5120,
+      "K": 5120,
+      "arithmetic_intensity": 1575.38,
+      "latency_ms": 2.8803,
+      "tflops": 74.56,
+      "effective_bw_gbs": 47.33
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 1,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 1.0,
+      "latency_ms": 0.3552,
+      "tflops": 0.4,
+      "effective_bw_gbs": 398.59
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 2,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 2.0,
+      "latency_ms": 0.2702,
+      "tflops": 1.05,
+      "effective_bw_gbs": 524.24
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 4,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 4.0,
+      "latency_ms": 0.2651,
+      "tflops": 2.14,
+      "effective_bw_gbs": 534.65
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 8,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 7.98,
+      "latency_ms": 0.264,
+      "tflops": 4.29,
+      "effective_bw_gbs": 537.44
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 16,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 15.93,
+      "latency_ms": 0.2658,
+      "tflops": 8.52,
+      "effective_bw_gbs": 534.84
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 32,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 31.73,
+      "latency_ms": 0.2664,
+      "tflops": 17.01,
+      "effective_bw_gbs": 536.02
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 64,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 62.92,
+      "latency_ms": 0.2951,
+      "tflops": 30.7,
+      "effective_bw_gbs": 487.86
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 128,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 123.76,
+      "latency_ms": 0.3525,
+      "tflops": 51.4,
+      "effective_bw_gbs": 415.34
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 256,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 239.58,
+      "latency_ms": 0.6355,
+      "tflops": 57.02,
+      "effective_bw_gbs": 238.01
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 512,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 450.29,
+      "latency_ms": 0.9345,
+      "tflops": 77.56,
+      "effective_bw_gbs": 172.24
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 1024,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 803.72,
+      "latency_ms": 1.8967,
+      "tflops": 76.43,
+      "effective_bw_gbs": 95.09
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 2048,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 1322.87,
+      "latency_ms": 3.7944,
+      "tflops": 76.41,
+      "effective_bw_gbs": 57.76
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "bf16",
+      "M": 4096,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 1953.92,
+      "latency_ms": 7.612,
+      "tflops": 76.17,
+      "effective_bw_gbs": 38.98
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 1,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 1.0,
+      "latency_ms": 0.3648,
+      "tflops": 0.39,
+      "effective_bw_gbs": 388.17
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 2,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 2.0,
+      "latency_ms": 0.2709,
+      "tflops": 1.05,
+      "effective_bw_gbs": 522.91
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 4,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 4.0,
+      "latency_ms": 0.264,
+      "tflops": 2.15,
+      "effective_bw_gbs": 536.82
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 8,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 7.98,
+      "latency_ms": 0.2652,
+      "tflops": 4.27,
+      "effective_bw_gbs": 534.94
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 16,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 15.93,
+      "latency_ms": 0.2646,
+      "tflops": 8.56,
+      "effective_bw_gbs": 537.34
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 32,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 31.73,
+      "latency_ms": 0.2655,
+      "tflops": 17.06,
+      "effective_bw_gbs": 537.77
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 64,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 62.92,
+      "latency_ms": 0.2976,
+      "tflops": 30.44,
+      "effective_bw_gbs": 483.85
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 128,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 123.76,
+      "latency_ms": 0.3536,
+      "tflops": 51.25,
+      "effective_bw_gbs": 414.1
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 256,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 239.58,
+      "latency_ms": 0.6384,
+      "tflops": 56.77,
+      "effective_bw_gbs": 236.93
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 512,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 450.29,
+      "latency_ms": 0.9415,
+      "tflops": 76.98,
+      "effective_bw_gbs": 170.96
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 1024,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 803.72,
+      "latency_ms": 1.9565,
+      "tflops": 74.09,
+      "effective_bw_gbs": 92.18
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 2048,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 1322.87,
+      "latency_ms": 3.8644,
+      "tflops": 75.02,
+      "effective_bw_gbs": 56.71
+    },
+    {
+      "shape": "qwen_mlp_5120x13824",
+      "dtype": "fp16",
+      "M": 4096,
+      "N": 13824,
+      "K": 5120,
+      "arithmetic_intensity": 1953.92,
+      "latency_ms": 7.762,
+      "tflops": 74.7,
+      "effective_bw_gbs": 38.23
+    }
+  ]
+}

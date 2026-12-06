@@ -1,0 +1,229 @@
+{
+  "timestamp": "2026-12-06T08:09:10Z",
+  "p2p_matrix": {
+    "size_mb": 64,
+    "matrix_gbs": [
+      [
+        0.0,
+        45.9,
+        45.88,
+        45.7,
+        31.31,
+        31.39,
+        31.44,
+        31.49
+      ],
+      [
+        46.48,
+        0.0,
+        45.85,
+        45.55,
+        31.25,
+        31.29,
+        31.33,
+        31.47
+      ],
+      [
+        45.61,
+        45.52,
+        0.0,
+        45.55,
+        31.21,
+        31.31,
+        31.22,
+        31.34
+      ],
+      [
+        45.62,
+        45.54,
+        45.18,
+        0.0,
+        31.3,
+        31.32,
+        31.32,
+        31.5
+      ],
+      [
+        31.43,
+        31.4,
+        31.43,
+        31.54,
+        0.0,
+        45.91,
+        46.02,
+        46.26
+      ],
+      [
+        31.19,
+        31.09,
+        31.32,
+        31.32,
+        45.27,
+        0.0,
+        45.71,
+        45.77
+      ],
+      [
+        31.39,
+        31.28,
+        31.4,
+        31.31,
+        45.56,
+        45.79,
+        0.0,
+        45.9
+      ],
+      [
+        31.53,
+        31.52,
+        31.51,
+        31.5,
+        46.17,
+        46.08,
+        45.97,
+        0.0
+      ]
+    ],
+    "intra_group_0_3_and_4_7_avg_gbs": 45.78,
+    "cross_group_0_3_to_4_7_avg_gbs": 31.36
+  },
+  "pcie_dma": {
+    "contiguous_pinned": [
+      {
+        "size_kb": 4,
+        "h2d_pinned_gbs": 0.63,
+        "d2h_pinned_gbs": 0.64,
+        "h2d_us": 6.52,
+        "d2h_us": 6.4
+      },
+      {
+        "size_kb": 16,
+        "h2d_pinned_gbs": 2.45,
+        "d2h_pinned_gbs": 2.55,
+        "h2d_us": 6.68,
+        "d2h_us": 6.43
+      },
+      {
+        "size_kb": 64,
+        "h2d_pinned_gbs": 9.37,
+        "d2h_pinned_gbs": 10.22,
+        "h2d_us": 7.0,
+        "d2h_us": 6.41
+      },
+      {
+        "size_kb": 256,
+        "h2d_pinned_gbs": 23.34,
+        "d2h_pinned_gbs": 26.1,
+        "h2d_us": 11.23,
+        "d2h_us": 10.04
+      },
+      {
+        "size_kb": 1024,
+        "h2d_pinned_gbs": 33.2,
+        "d2h_pinned_gbs": 34.57,
+        "h2d_us": 31.58,
+        "d2h_us": 30.33
+      },
+      {
+        "size_kb": 4096,
+        "h2d_pinned_gbs": 36.76,
+        "d2h_pinned_gbs": 37.0,
+        "h2d_us": 114.11,
+        "d2h_us": 113.35
+      },
+      {
+        "size_kb": 16384,
+        "h2d_pinned_gbs": 54.54,
+        "d2h_pinned_gbs": 55.19,
+        "h2d_us": 307.63,
+        "d2h_us": 304.0
+      },
+      {
+        "size_kb": 65536,
+        "h2d_pinned_gbs": 54.61,
+        "d2h_pinned_gbs": 55.73,
+        "h2d_us": 1228.78,
+        "d2h_us": 1204.13
+      },
+      {
+        "size_kb": 262144,
+        "h2d_pinned_gbs": 55.18,
+        "d2h_pinned_gbs": 56.21,
+        "h2d_us": 4864.63,
+        "d2h_us": 4775.43
+      }
+    ],
+    "scattered_vs_gather_d2h": [
+      {
+        "page_kb": 16,
+        "n_pages": 2048,
+        "total_mb": 32,
+        "scattered_d2h_gbs": 1.67,
+        "gather_plus_contig_d2h_gbs": 39.63,
+        "speedup": 23.73
+      },
+      {
+        "page_kb": 32,
+        "n_pages": 1024,
+        "total_mb": 32,
+        "scattered_d2h_gbs": 3.29,
+        "gather_plus_contig_d2h_gbs": 39.68,
+        "speedup": 12.06
+      },
+      {
+        "page_kb": 64,
+        "n_pages": 512,
+        "total_mb": 32,
+        "scattered_d2h_gbs": 6.51,
+        "gather_plus_contig_d2h_gbs": 39.76,
+        "speedup": 6.11
+      },
+      {
+        "page_kb": 128,
+        "n_pages": 256,
+        "total_mb": 32,
+        "scattered_d2h_gbs": 12.8,
+        "gather_plus_contig_d2h_gbs": 39.62,
+        "speedup": 3.1
+      },
+      {
+        "page_kb": 256,
+        "n_pages": 128,
+        "total_mb": 32,
+        "scattered_d2h_gbs": 21.6,
+        "gather_plus_contig_d2h_gbs": 39.33,
+        "speedup": 1.82
+      },
+      {
+        "page_kb": 1024,
+        "n_pages": 32,
+        "total_mb": 32,
+        "scattered_d2h_gbs": 29.55,
+        "gather_plus_contig_d2h_gbs": 39.34,
+        "speedup": 1.33
+      }
+    ]
+  },
+  "mccl": {
+    "all_reduce_perf": {
+      "2gpu": [],
+      "4gpu": [],
+      "8gpu": []
+    },
+    "all_gather_perf": {
+      "2gpu": [],
+      "4gpu": [],
+      "8gpu": []
+    },
+    "reduce_scatter_perf": {
+      "2gpu": [],
+      "4gpu": [],
+      "8gpu": []
+    },
+    "alltoall_perf": {
+      "2gpu": [],
+      "4gpu": [],
+      "8gpu": []
+    }
+  }
+}

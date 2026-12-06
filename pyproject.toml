@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "s4000-opt"
+version = "0.1.0"
+description = "Open-source inference & systems infra for 8x Moore Threads MTT S4000 (MUSA mp_22)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+s4000-opt = "s4000_opt.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["s4000_opt*"]

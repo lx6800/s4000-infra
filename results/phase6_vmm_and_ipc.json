@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-06T08:22:51Z",
+  "vmm_sleep_mode": {
+    "device_id": 0,
+    "requested_gib": 16,
+    "granularity_mb": 0.25,
+    "alloc_ms": 18.29,
+    "sleep_ms": 7.41,
+    "wake_plus_zero_ms": 28.99,
+    "vram_freed_on_sleep_gib": 15.9,
+    "graph_output_before_sleep": 2.5,
+    "graph_output_after_wake_zero_recapture": 2.5,
+    "zero_recapture_exact_match": true
+  },
+  "ipc_subslice_audit": {
+    "src_dev": 4,
+    "dst_dev": 5,
+    "expected_subslice_value": 777777,
+    "base_sentinel_value": 111111,
+    "resolved_offset_bytes": 4194304,
+    "raw_subslice_ipc_rc": [
+      0,
+      0
+    ],
+    "raw_subslice_ipc_read_value": 111111,
+    "raw_ipc_lost_offset_trap": true,
+    "safe_base_plus_offset_rc": [
+      0,
+      0
+    ],
+    "safe_base_plus_offset_read_value": 777777,
+    "safe_ipc_exact_match": true
+  }
+}

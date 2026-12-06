@@ -1,0 +1,1086 @@
+{
+  "timestamp": "2026-12-06T08:11:30Z",
+  "dtype": "bfloat16",
+  "configs": {
+    "2gpu_intra_mpb": {
+      "device_ids": [
+        4,
+        5
+      ],
+      "ops": {
+        "all_reduce": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 85.48,
+            "algbw_gbs": 0.05,
+            "busbw_gbs": 0.05
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 83.19,
+            "algbw_gbs": 0.2,
+            "busbw_gbs": 0.2
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 86.69,
+            "algbw_gbs": 0.76,
+            "busbw_gbs": 0.76
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 103.52,
+            "algbw_gbs": 2.53,
+            "busbw_gbs": 2.53
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 199.72,
+            "algbw_gbs": 5.25,
+            "busbw_gbs": 5.25
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 572.12,
+            "algbw_gbs": 7.33,
+            "busbw_gbs": 7.33
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 2133.9,
+            "algbw_gbs": 7.86,
+            "busbw_gbs": 7.86
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 8224.13,
+            "algbw_gbs": 8.16,
+            "busbw_gbs": 8.16
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 16346.61,
+            "algbw_gbs": 8.21,
+            "busbw_gbs": 8.21
+          }
+        ],
+        "all_gather": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 69.71,
+            "algbw_gbs": 0.06,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 72.31,
+            "algbw_gbs": 0.23,
+            "busbw_gbs": 0.11
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 73.95,
+            "algbw_gbs": 0.89,
+            "busbw_gbs": 0.44
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 93.97,
+            "algbw_gbs": 2.79,
+            "busbw_gbs": 1.39
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 161.22,
+            "algbw_gbs": 6.5,
+            "busbw_gbs": 3.25
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 432.08,
+            "algbw_gbs": 9.71,
+            "busbw_gbs": 4.85
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 1563.97,
+            "algbw_gbs": 10.73,
+            "busbw_gbs": 5.36
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 5973.05,
+            "algbw_gbs": 11.24,
+            "busbw_gbs": 5.62
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 11841.81,
+            "algbw_gbs": 11.33,
+            "busbw_gbs": 5.67
+          }
+        ],
+        "reduce_scatter": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 69.23,
+            "algbw_gbs": 0.06,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 68.04,
+            "algbw_gbs": 0.24,
+            "busbw_gbs": 0.12
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 77.44,
+            "algbw_gbs": 0.85,
+            "busbw_gbs": 0.42
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 86.23,
+            "algbw_gbs": 3.04,
+            "busbw_gbs": 1.52
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 141.25,
+            "algbw_gbs": 7.42,
+            "busbw_gbs": 3.71
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 388.17,
+            "algbw_gbs": 10.81,
+            "busbw_gbs": 5.4
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 1408.03,
+            "algbw_gbs": 11.92,
+            "busbw_gbs": 5.96
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 5337.75,
+            "algbw_gbs": 12.57,
+            "busbw_gbs": 6.29
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 10575.34,
+            "algbw_gbs": 12.69,
+            "busbw_gbs": 6.35
+          }
+        ],
+        "all_to_all": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 99.24,
+            "algbw_gbs": 0.04,
+            "busbw_gbs": 0.02
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 98.52,
+            "algbw_gbs": 0.17,
+            "busbw_gbs": 0.08
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 103.36,
+            "algbw_gbs": 0.63,
+            "busbw_gbs": 0.32
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 117.34,
+            "algbw_gbs": 2.23,
+            "busbw_gbs": 1.12
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 178.14,
+            "algbw_gbs": 5.89,
+            "busbw_gbs": 2.94
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 195.32,
+            "algbw_gbs": 21.47,
+            "busbw_gbs": 10.74
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 386.02,
+            "algbw_gbs": 43.46,
+            "busbw_gbs": 21.73
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 1022.83,
+            "algbw_gbs": 65.61,
+            "busbw_gbs": 32.81
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 1894.15,
+            "algbw_gbs": 70.86,
+            "busbw_gbs": 35.43
+          }
+        ]
+      }
+    },
+    "2gpu_cross_node": {
+      "device_ids": [
+        0,
+        4
+      ],
+      "ops": {
+        "all_reduce": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 90.96,
+            "algbw_gbs": 0.05,
+            "busbw_gbs": 0.05
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 75.82,
+            "algbw_gbs": 0.22,
+            "busbw_gbs": 0.22
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 81.56,
+            "algbw_gbs": 0.8,
+            "busbw_gbs": 0.8
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 118.47,
+            "algbw_gbs": 2.21,
+            "busbw_gbs": 2.21
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 268.54,
+            "algbw_gbs": 3.9,
+            "busbw_gbs": 3.9
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 897.61,
+            "algbw_gbs": 4.67,
+            "busbw_gbs": 4.67
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 3579.62,
+            "algbw_gbs": 4.69,
+            "busbw_gbs": 4.69
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 14086.73,
+            "algbw_gbs": 4.76,
+            "busbw_gbs": 4.76
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 28116.05,
+            "algbw_gbs": 4.77,
+            "busbw_gbs": 4.77
+          }
+        ],
+        "all_gather": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 70.8,
+            "algbw_gbs": 0.06,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 69.45,
+            "algbw_gbs": 0.24,
+            "busbw_gbs": 0.12
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 74.47,
+            "algbw_gbs": 0.88,
+            "busbw_gbs": 0.44
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 104.45,
+            "algbw_gbs": 2.51,
+            "busbw_gbs": 1.25
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 219.07,
+            "algbw_gbs": 4.79,
+            "busbw_gbs": 2.39
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 685.73,
+            "algbw_gbs": 6.12,
+            "busbw_gbs": 3.06
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 2641.84,
+            "algbw_gbs": 6.35,
+            "busbw_gbs": 3.18
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 10329.6,
+            "algbw_gbs": 6.5,
+            "busbw_gbs": 3.25
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 20572.71,
+            "algbw_gbs": 6.52,
+            "busbw_gbs": 3.26
+          }
+        ],
+        "reduce_scatter": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 73.73,
+            "algbw_gbs": 0.06,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 70.44,
+            "algbw_gbs": 0.23,
+            "busbw_gbs": 0.12
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 72.52,
+            "algbw_gbs": 0.9,
+            "busbw_gbs": 0.45
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 92.5,
+            "algbw_gbs": 2.83,
+            "busbw_gbs": 1.42
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 185.31,
+            "algbw_gbs": 5.66,
+            "busbw_gbs": 2.83
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 591.36,
+            "algbw_gbs": 7.09,
+            "busbw_gbs": 3.55
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 2342.31,
+            "algbw_gbs": 7.16,
+            "busbw_gbs": 3.58
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 9123.66,
+            "algbw_gbs": 7.36,
+            "busbw_gbs": 3.68
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 18154.51,
+            "algbw_gbs": 7.39,
+            "busbw_gbs": 3.7
+          }
+        ],
+        "all_to_all": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 99.42,
+            "algbw_gbs": 0.04,
+            "busbw_gbs": 0.02
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 98.42,
+            "algbw_gbs": 0.17,
+            "busbw_gbs": 0.08
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 102.85,
+            "algbw_gbs": 0.64,
+            "busbw_gbs": 0.32
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 118.88,
+            "algbw_gbs": 2.21,
+            "busbw_gbs": 1.1
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 181.05,
+            "algbw_gbs": 5.79,
+            "busbw_gbs": 2.9
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 224.61,
+            "algbw_gbs": 18.67,
+            "busbw_gbs": 9.34
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 591.06,
+            "algbw_gbs": 28.38,
+            "busbw_gbs": 14.19
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 1558.88,
+            "algbw_gbs": 43.05,
+            "busbw_gbs": 21.52
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 2969.75,
+            "algbw_gbs": 45.19,
+            "busbw_gbs": 22.6
+          }
+        ]
+      }
+    },
+    "4gpu_intra_mpb": {
+      "device_ids": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "ops": {
+        "all_reduce": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 112.19,
+            "algbw_gbs": 0.04,
+            "busbw_gbs": 0.05
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 109.37,
+            "algbw_gbs": 0.15,
+            "busbw_gbs": 0.22
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 114.46,
+            "algbw_gbs": 0.57,
+            "busbw_gbs": 0.86
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 133.53,
+            "algbw_gbs": 1.96,
+            "busbw_gbs": 2.94
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 269.42,
+            "algbw_gbs": 3.89,
+            "busbw_gbs": 5.84
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 773.23,
+            "algbw_gbs": 5.42,
+            "busbw_gbs": 8.14
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 3118.36,
+            "algbw_gbs": 5.38,
+            "busbw_gbs": 8.07
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 12179.88,
+            "algbw_gbs": 5.51,
+            "busbw_gbs": 8.26
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 24246.54,
+            "algbw_gbs": 5.54,
+            "busbw_gbs": 8.3
+          }
+        ],
+        "all_gather": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 93.31,
+            "algbw_gbs": 0.04,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 86.17,
+            "algbw_gbs": 0.19,
+            "busbw_gbs": 0.14
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 89.71,
+            "algbw_gbs": 0.73,
+            "busbw_gbs": 0.55
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 118.48,
+            "algbw_gbs": 2.21,
+            "busbw_gbs": 1.66
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 194.62,
+            "algbw_gbs": 5.39,
+            "busbw_gbs": 4.04
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 526.52,
+            "algbw_gbs": 7.97,
+            "busbw_gbs": 5.97
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 1978.57,
+            "algbw_gbs": 8.48,
+            "busbw_gbs": 6.36
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 7614.89,
+            "algbw_gbs": 8.81,
+            "busbw_gbs": 6.61
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 15114.31,
+            "algbw_gbs": 8.88,
+            "busbw_gbs": 6.66
+          }
+        ],
+        "reduce_scatter": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 81.63,
+            "algbw_gbs": 0.05,
+            "busbw_gbs": 0.04
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 84.24,
+            "algbw_gbs": 0.19,
+            "busbw_gbs": 0.15
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 83.3,
+            "algbw_gbs": 0.79,
+            "busbw_gbs": 0.59
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 111.61,
+            "algbw_gbs": 2.35,
+            "busbw_gbs": 1.76
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 174.64,
+            "algbw_gbs": 6.0,
+            "busbw_gbs": 4.5
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 473.16,
+            "algbw_gbs": 8.86,
+            "busbw_gbs": 6.65
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 1866.73,
+            "algbw_gbs": 8.99,
+            "busbw_gbs": 6.74
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 7177.82,
+            "algbw_gbs": 9.35,
+            "busbw_gbs": 7.01
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 14245.63,
+            "algbw_gbs": 9.42,
+            "busbw_gbs": 7.07
+          }
+        ],
+        "all_to_all": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 103.3,
+            "algbw_gbs": 0.04,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 103.28,
+            "algbw_gbs": 0.16,
+            "busbw_gbs": 0.12
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 104.94,
+            "algbw_gbs": 0.62,
+            "busbw_gbs": 0.47
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 113.01,
+            "algbw_gbs": 2.32,
+            "busbw_gbs": 1.74
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 152.36,
+            "algbw_gbs": 6.88,
+            "busbw_gbs": 5.16
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 230.09,
+            "algbw_gbs": 18.23,
+            "busbw_gbs": 13.67
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 456.99,
+            "algbw_gbs": 36.71,
+            "busbw_gbs": 27.53
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 1441.24,
+            "algbw_gbs": 46.56,
+            "busbw_gbs": 34.92
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 2644.59,
+            "algbw_gbs": 50.75,
+            "busbw_gbs": 38.06
+          }
+        ]
+      }
+    },
+    "8gpu_full": {
+      "device_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ops": {
+        "all_reduce": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 138.75,
+            "algbw_gbs": 0.03,
+            "busbw_gbs": 0.05
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 148.54,
+            "algbw_gbs": 0.11,
+            "busbw_gbs": 0.19
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 149.89,
+            "algbw_gbs": 0.44,
+            "busbw_gbs": 0.77
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 172.91,
+            "algbw_gbs": 1.52,
+            "busbw_gbs": 2.65
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 376.39,
+            "algbw_gbs": 2.79,
+            "busbw_gbs": 4.88
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 1181.65,
+            "algbw_gbs": 3.55,
+            "busbw_gbs": 6.21
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 5073.88,
+            "algbw_gbs": 3.31,
+            "busbw_gbs": 5.79
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 20026.26,
+            "algbw_gbs": 3.35,
+            "busbw_gbs": 5.86
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 39958.3,
+            "algbw_gbs": 3.36,
+            "busbw_gbs": 5.88
+          }
+        ],
+        "all_gather": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 122.92,
+            "algbw_gbs": 0.03,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 121.22,
+            "algbw_gbs": 0.14,
+            "busbw_gbs": 0.12
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 114.57,
+            "algbw_gbs": 0.57,
+            "busbw_gbs": 0.5
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 127.83,
+            "algbw_gbs": 2.05,
+            "busbw_gbs": 1.79
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 253.25,
+            "algbw_gbs": 4.14,
+            "busbw_gbs": 3.62
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 748.19,
+            "algbw_gbs": 5.61,
+            "busbw_gbs": 4.91
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 3001.96,
+            "algbw_gbs": 5.59,
+            "busbw_gbs": 4.89
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 11743.53,
+            "algbw_gbs": 5.71,
+            "busbw_gbs": 5.0
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 23428.88,
+            "algbw_gbs": 5.73,
+            "busbw_gbs": 5.01
+          }
+        ],
+        "reduce_scatter": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 113.95,
+            "algbw_gbs": 0.04,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 106.41,
+            "algbw_gbs": 0.15,
+            "busbw_gbs": 0.13
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 110.29,
+            "algbw_gbs": 0.59,
+            "busbw_gbs": 0.52
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 189.88,
+            "algbw_gbs": 1.38,
+            "busbw_gbs": 1.21
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 230.22,
+            "algbw_gbs": 4.55,
+            "busbw_gbs": 3.99
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 685.89,
+            "algbw_gbs": 6.12,
+            "busbw_gbs": 5.35
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 2908.07,
+            "algbw_gbs": 5.77,
+            "busbw_gbs": 5.05
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 11387.13,
+            "algbw_gbs": 5.89,
+            "busbw_gbs": 5.16
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 22685.85,
+            "algbw_gbs": 5.92,
+            "busbw_gbs": 5.18
+          }
+        ],
+        "all_to_all": [
+          {
+            "size_kb": 4,
+            "bytes": 4096,
+            "latency_us": 142.93,
+            "algbw_gbs": 0.03,
+            "busbw_gbs": 0.03
+          },
+          {
+            "size_kb": 16,
+            "bytes": 16384,
+            "latency_us": 124.49,
+            "algbw_gbs": 0.13,
+            "busbw_gbs": 0.12
+          },
+          {
+            "size_kb": 64,
+            "bytes": 65536,
+            "latency_us": 109.57,
+            "algbw_gbs": 0.6,
+            "busbw_gbs": 0.52
+          },
+          {
+            "size_kb": 256,
+            "bytes": 262144,
+            "latency_us": 126.22,
+            "algbw_gbs": 2.08,
+            "busbw_gbs": 1.82
+          },
+          {
+            "size_kb": 1024,
+            "bytes": 1048576,
+            "latency_us": 176.25,
+            "algbw_gbs": 5.95,
+            "busbw_gbs": 5.21
+          },
+          {
+            "size_kb": 4096,
+            "bytes": 4194304,
+            "latency_us": 347.87,
+            "algbw_gbs": 12.06,
+            "busbw_gbs": 10.55
+          },
+          {
+            "size_kb": 16384,
+            "bytes": 16777216,
+            "latency_us": 1044.3,
+            "algbw_gbs": 16.07,
+            "busbw_gbs": 14.06
+          },
+          {
+            "size_kb": 65536,
+            "bytes": 67108864,
+            "latency_us": 3744.17,
+            "algbw_gbs": 17.92,
+            "busbw_gbs": 15.68
+          },
+          {
+            "size_kb": 131072,
+            "bytes": 134217728,
+            "latency_us": 7495.69,
+            "algbw_gbs": 17.91,
+            "busbw_gbs": 15.67
+          }
+        ]
+      }
+    }
+  }
+}

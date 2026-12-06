@@ -1,0 +1,308 @@
+{
+  "hostname": "autodl-container-xp3ajedyu0-a5e7a1cb",
+  "kernel": "5.15.0-105-generic",
+  "checks": [
+    {
+      "name": "musa_devices",
+      "status": "WARN",
+      "summary": "8x MTT S4000 (mp_22, 56 MPs, 47.9 GiB/card) — 3 GPU(s) with pre-occupied VRAM",
+      "details": {
+        "count": 8,
+        "bf16_supported": true,
+        "gpus": [
+          {
+            "id": 0,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 45.78,
+            "used_gib": 2.12
+          },
+          {
+            "id": 1,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 32.61,
+            "used_gib": 15.29
+          },
+          {
+            "id": 2,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 42.03,
+            "used_gib": 5.87
+          },
+          {
+            "id": 3,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 30.2,
+            "used_gib": 17.7
+          },
+          {
+            "id": 4,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 45.68,
+            "used_gib": 2.22
+          },
+          {
+            "id": 5,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 45.33,
+            "used_gib": 2.57
+          },
+          {
+            "id": 6,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 45.51,
+            "used_gib": 2.39
+          },
+          {
+            "id": 7,
+            "name": "MTT S4000",
+            "arch": "mp_22",
+            "capability": [
+              2,
+              2
+            ],
+            "multi_processor_count": 56,
+            "total_gib": 47.9,
+            "free_gib": 45.81,
+            "used_gib": 2.09
+          }
+        ],
+        "warnings": [
+          "GPU 1 has 15.29 GiB pre-occupied memory (32.61 GiB free)",
+          "GPU 2 has 5.87 GiB pre-occupied memory (42.03 GiB free)",
+          "GPU 3 has 17.70 GiB pre-occupied memory (30.20 GiB free)"
+        ]
+      }
+    },
+    {
+      "name": "sdk_and_frameworks",
+      "status": "PASS",
+      "summary": "mthreads-gmi:2.4.2           Driver Version:5.2.0-server | torch=2.11.0.post1 | torch_musa=2.11.0.post1+b431668 | vllm=0.29.1.dev0+g98dff2a.d20260926",
+      "details": {
+        "python": "/usr/bin/python",
+        "python_version": "3.10.12",
+        "musa_home": "/usr/local/musa",
+        "mcc_version": [
+          "clang version 14.0.0 (git@sh-code.mthreads.com:sw/mtcc.git 8a8cb2971e3084fc442baeacb7447e3d73263dc8)",
+          "mcc version 5.2.0"
+        ],
+        "driver_line": "mthreads-gmi:2.4.2           Driver Version:5.2.0-server",
+        "libraries": {
+          "libmusart": [
+            "libmusart.so.5",
+            "libmusart.so.5.2.0"
+          ],
+          "libmccl": [
+            "libmccl.so.2",
+            "libmccl.so.2.11.4"
+          ],
+          "libmudnn": [
+            "libmudnn.so.3",
+            "libmudnn.so.3.4.0.0"
+          ],
+          "libmublas": [
+            "libmublas.so.1",
+            "libmublas.so.1.13.0"
+          ],
+          "libmupti": [
+            "libmupti.so.1",
+            "libmupti.so.1.3.0"
+          ]
+        },
+        "packages": {
+          "torch": "2.11.0.post1",
+          "torch_musa": "2.11.0.post1+b431668",
+          "vllm": "0.29.1.dev0+g98dff2a.d20260926",
+          "triton": "3.2.0",
+          "transformers": "5.13.0",
+          "flash_attn": "installed",
+          "sglang": null
+        }
+      }
+    },
+    {
+      "name": "topology",
+      "status": "INFO",
+      "summary": "Detected interconnect fabric: PCIe-MPB, PCIe-NODE (no MTLink detected; PCIe-only topology)",
+      "details": {
+        "has_mtlink": false,
+        "has_mpb": true,
+        "has_node": true,
+        "has_sys": false,
+        "matrix": [
+          "GPU0     GPU1     GPU2     GPU3     GPU4     GPU5     GPU6     GPU7     NIC0     NIC1     NIC2     CPU Affinity   NUMA Affinity  ",
+          "GPU0     X        MPB      MPB      MPB      NODE     NODE     NODE     NODE     MPB      NODE     SYS      0-31,64-95     0              ",
+          "GPU1     MPB      X        MPB      MPB      NODE     NODE     NODE     NODE     MPB      NODE     SYS      0-31,64-95     0              ",
+          "GPU2     MPB      MPB      X        MPB      NODE     NODE     NODE     NODE     MPB      NODE     SYS      0-31,64-95     0              ",
+          "GPU3     MPB      MPB      MPB      X        NODE     NODE     NODE     NODE     MPB      NODE     SYS      0-31,64-95     0              ",
+          "GPU4     NODE     NODE     NODE     NODE     X        MPB      MPB      MPB      NODE     NODE     SYS      0-31,64-95     0              ",
+          "GPU5     NODE     NODE     NODE     NODE     MPB      X        MPB      MPB      NODE     NODE     SYS      0-31,64-95     0              ",
+          "GPU6     NODE     NODE     NODE     NODE     MPB      MPB      X        MPB      NODE     NODE     SYS      0-31,64-95     0              ",
+          "GPU7     NODE     NODE     NODE     NODE     MPB      MPB      MPB      X        NODE     NODE     SYS      0-31,64-95     0              "
+        ]
+      }
+    },
+    {
+      "name": "p2p_access",
+      "status": "PASS",
+      "summary": "P2P peer access enabled for 56/56 directed GPU pairs",
+      "details": {
+        "p2p_pairs": 56,
+        "total_pairs": 56,
+        "matrix": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "name": "vmm_ipc_probe",
+      "status": "PASS",
+      "summary": "libmusa VMM symbols: muMemCreate=True, muMemMap=True, muMemGetAddressRange_v2=True, attr102=True",
+      "details": {
+        "muMemCreate": true,
+        "muMemMap": true,
+        "muMemGetAddressRange_v2": true,
+        "attr_102_vmm_supported": true
+      }
+    },
+    {
+      "name": "host_resources",
+      "status": "PASS",
+      "summary": "CPU=128 vCPU | RAM=985.3/1007.5 GiB avail | /dev/shm=400.0/400.0 GiB",
+      "details": {
+        "cpu_count": 128,
+        "ram_total_gib": 1007.5,
+        "ram_avail_gib": 985.3,
+        "shm_total_gib": 400.0,
+        "shm_free_gib": 400.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-12-06T08:48:45Z",
+  "model": "/root/autodl-tmp/models/Qwen3-1.7B",
+  "tp_size": 1,
+  "visible_devices": "0",
+  "mode": "graph_budgeted",
+  "attention_backend": "FLASH_ATTN",
+  "block_size": 32,
+  "init_and_capture_sec": 81.3,
+  "sanity_check_reply": "4\n\nOkay, so I need to figure out what 2 plus",
+  "batches": [
+    {
+      "batch_size": 1,
+      "elapsed_sec": 0.931,
+      "prompt_tokens": 90,
+      "output_tokens": 64,
+      "output_tok_per_sec": 68.7,
+      "total_tok_per_sec": 165.4
+    },
+    {
+      "batch_size": 8,
+      "elapsed_sec": 1.289,
+      "prompt_tokens": 720,
+      "output_tokens": 512,
+      "output_tok_per_sec": 397.3,
+      "total_tok_per_sec": 955.9
+    },
+    {
+      "batch_size": 32,
+      "elapsed_sec": 1.958,
+      "prompt_tokens": 2880,
+      "output_tokens": 2048,
+      "output_tok_per_sec": 1045.8,
+      "total_tok_per_sec": 2516.4
+    },
+    {
+      "batch_size": 64,
+      "elapsed_sec": 2.774,
+      "prompt_tokens": 5760,
+      "output_tokens": 4096,
+      "output_tok_per_sec": 1476.3,
+      "total_tok_per_sec": 3552.4
+    }
+  ]
+}

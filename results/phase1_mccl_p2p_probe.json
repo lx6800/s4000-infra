@@ -1,0 +1,79 @@
+[
+  {
+    "label": "4GPU default",
+    "env": {},
+    "gpus": 4,
+    "ms": 12.19,
+    "algbw_gbs": 5.5,
+    "busbw_gbs": 8.26
+  },
+  {
+    "label": "4GPU MCCL_P2P_LEVEL=SYS",
+    "env": {
+      "MCCL_P2P_LEVEL": "SYS"
+    },
+    "gpus": 4,
+    "ms": 12.18,
+    "algbw_gbs": 5.51,
+    "busbw_gbs": 8.26
+  },
+  {
+    "label": "4GPU MCCL_P2P_LEVEL=5",
+    "env": {
+      "MCCL_P2P_LEVEL": "5"
+    },
+    "gpus": 4,
+    "ms": 12.18,
+    "algbw_gbs": 5.51,
+    "busbw_gbs": 8.27
+  },
+  {
+    "label": "4GPU MCCL_SHM_DISABLE=1",
+    "env": {
+      "MCCL_SHM_DISABLE": "1"
+    },
+    "gpus": 4,
+    "ms": 12.19,
+    "algbw_gbs": 5.5,
+    "busbw_gbs": 8.26
+  },
+  {
+    "label": "4GPU P2P_LEVEL=SYS+SHM=0",
+    "env": {
+      "MCCL_P2P_LEVEL": "SYS",
+      "MCCL_SHM_DISABLE": "1"
+    },
+    "gpus": 4,
+    "ms": 12.19,
+    "algbw_gbs": 5.51,
+    "busbw_gbs": 8.26
+  },
+  {
+    "label": "8GPU default",
+    "env": {},
+    "gpus": 8,
+    "ms": 20.18,
+    "algbw_gbs": 3.33,
+    "busbw_gbs": 5.82
+  },
+  {
+    "label": "8GPU MCCL_P2P_LEVEL=SYS",
+    "env": {
+      "MCCL_P2P_LEVEL": "SYS"
+    },
+    "gpus": 8,
+    "ms": 20.04,
+    "algbw_gbs": 3.35,
+    "busbw_gbs": 5.86
+  },
+  {
+    "label": "8GPU MCCL_SHM_DISABLE=1",
+    "env": {
+      "MCCL_SHM_DISABLE": "1"
+    },
+    "gpus": 8,
+    "ms": 20.04,
+    "algbw_gbs": 3.35,
+    "busbw_gbs": 5.86
+  }
+]
