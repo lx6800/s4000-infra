@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-12-06T09:41:59Z",
+  "model": "/root/autodl-tmp/models/Qwen3-8B",
+  "tp_size": 2,
+  "visible_devices": "4,5",
+  "mode": "graph_budgeted",
+  "attention_backend": "FLASH_ATTN",
+  "block_size": 32,
+  "init_and_capture_sec": 102.99,
+  "sanity_check_reply": "4\n\nWhat is 2 + 2? Reply with just the number",
+  "batches": [
+    {
+      "batch_size": 1,
+      "elapsed_sec": 1.628,
+      "prompt_tokens": 90,
+      "output_tokens": 64,
+      "output_tok_per_sec": 39.3,
+      "total_tok_per_sec": 94.6
+    },
+    {
+      "batch_size": 8,
+      "elapsed_sec": 2.213,
+      "prompt_tokens": 720,
+      "output_tokens": 512,
+      "output_tok_per_sec": 231.4,
+      "total_tok_per_sec": 556.8
+    },
+    {
+      "batch_size": 32,
+      "elapsed_sec": 2.972,
+      "prompt_tokens": 2880,
+      "output_tokens": 2048,
+      "output_tok_per_sec": 689.2,
+      "total_tok_per_sec": 1658.3
+    },
+    {
+      "batch_size": 64,
+      "elapsed_sec": 4.133,
+      "prompt_tokens": 5760,
+      "output_tokens": 4096,
+      "output_tok_per_sec": 991.1,
+      "total_tok_per_sec": 2384.9
+    }
+  ]
+}

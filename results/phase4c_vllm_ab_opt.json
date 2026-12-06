@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-06T09:23:53Z",
+  "enable_opt": 1,
+  "hook_installed": true,
+  "hook_stats": {
+    "fused_add_rmsnorm_calls": 16856,
+    "fallback_calls": 17157,
+    "installed": true
+  },
+  "init_sec": 25.07,
+  "greedy_outputs": [
+    " 17 * 23 = 391. Let me know if you need more help.\n\nWait, but I think I made a mistake.",
+    " The capital city of France is Paris. The answer is Paris. \n\nWait, that's too simple. Let me think again. Oh, right, the question",
+    " L2 cache is a type of high-speed memory that stores data and instructions accessed by the CPU, providing a faster alternative to the main memory (RAM) to",
+    " You can use any built-in functions or modules. The one-liner should be as efficient as possible. Also, the one-liner should not use any loops"
+  ],
+  "batches": [
+    {
+      "batch_size": 1,
+      "elapsed_sec": 1.208,
+      "output_tok_per_sec": 53.0,
+      "total_tok_per_sec": 97.7
+    },
+    {
+      "batch_size": 8,
+      "elapsed_sec": 1.243,
+      "output_tok_per_sec": 412.0,
+      "total_tok_per_sec": 759.6
+    },
+    {
+      "batch_size": 32,
+      "elapsed_sec": 1.731,
+      "output_tok_per_sec": 1183.0,
+      "total_tok_per_sec": 2181.1
+    },
+    {
+      "batch_size": 64,
+      "elapsed_sec": 2.364,
+      "output_tok_per_sec": 1732.5,
+      "total_tok_per_sec": 3194.3
+    }
+  ]
+}

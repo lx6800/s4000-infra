@@ -52,3 +52,15 @@
 | **多流重叠铁律** | **PCIe DMA + GEMM = 99.4%–100%**；MCCL + GEMM = **1.8%–3.6%**（即使只占 16/56 MP 仍为 **0.5%**！） | SM 互斥（16+40 SM）可达成 +87.4% | **放弃 `mp_22` 计算-MCCL 多流重叠**，全力利用 PCIe Gen5 DMA 异步 KV 预取/卸载 |
 | **MUSA Graph 句柄** | Driver 5.2.0 测至 **2,600 个 16-op 图无抖动**，但固定占 **+0.51 MiB/图** | ~1,900 图触发轮换抖动 | 用 `FULL_DECODE_ONLY` 几何分桶省 1.5+ GiB/卡显存，BS=1 提速 +16% |
 | **原生 VMM `sleep_mode`** | **原生支持**（16 GiB 7.4 ms 休眠 / 29.0 ms 唤醒 / **0 重捕获**） | 原生支持 | 可直接支撑 RL Rollout / Training 共卡显存复用 |
+
+### 坑 8：HuggingFace `transformers` Eager SDPA 在 `seq_len >= 8192` 下触发 `MUSA illegal memory access` 并锁死单卡上下文
+- **现象**：直接用 HF `transformers` 在 MTT S4000 上跑 `Qwen3-1.7B` `seq_len=8192` 的 BF16 前向，会抛出 `RuntimeError: MUSA error: an illegal memory access was encountered`，且可能导致该卡（如 GPU 0）的驱动上下文在当前容器生命周期内挂死。
+- **解法**：`seq_len >= 8192` 长上下文推理统一使用 **vLLM-MUSA `FLASH_ATTN` + `block_size=32`**（已在同卡稳定跑通 16K 冷预填充 `2,856.7 ms`），避免直接用 HF Eager SDPA 跑超长序列。
+
+### 坑 9：`mp_22` 核函数中非 2 次幂 `int64` 除法导致 **10× 性能退化**（实测案例）
+- **实测对照**：在手写 3D Vision RoPE（`D=80`, `half=40` 非 2 次幂）时，初版用 1D Grid 做 `idx % half` / `idx / half`（64 位除法/取模）导致 `N=16384` 下退化至 **0.54×**（反慢于 Eager）；重构为 **2D Grid `(num_tokens, num_heads)` + 1D Block `(half)` 零除法直映**后，立刻跃升至 **3.22×–5.28×**（`N=4096, H=16, D=128` 达 **5.28×**，较初版提速近 **10×**）。
+- **结论**：编写 `mp_22` MUSA C++ 核时，务必用多维 Grid/Block 坐标替代任何循环内或线程索引中的非 2 次幂 `int64` 除法。
+
+### 坑 10：切勿用 Python `ctypes` 钩子覆盖 `vllm_c` 已有 C++ 算子
+- **实测对照**：`vllm-musa 0.29.1` 已内置 C++ `vllm_c` `fused_add_rms_norm`。实测通过 Python `ctypes` 拦截 16,856 次调用后，由于每层增加 Python/ctypes/stream 调度开销，BS=1 反而微降 `-11.4%`（BS=64 `-0.6%`）。
+- **结论**：自研 `mp_22` 融合核应聚焦在框架缺失或未融合的高收益算子（`Add+RMSNorm+INT8` **4.52×**、`SwiGLU-Bwd` **4.58×**、`3D Vision RoPE` **5.28×**、`P2P AllReduce` **5.46×**、`musa_kvcacheio` **27.2×**）。

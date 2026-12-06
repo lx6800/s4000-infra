@@ -1,0 +1,166 @@
+{
+  "timestamp": "2026-12-06T09:22:26Z",
+  "qwen3_1_7b_kv_offload": [
+    {
+      "model_layout": "Qwen3-1.7B (28L, blk=32)",
+      "seq_len": 4096,
+      "num_layers": 28,
+      "page_kb": 128,
+      "pages_per_layer": 128,
+      "total_kv_mb": 448.0,
+      "stock_d2h_ms": 28.31,
+      "kvio_d2h_ms": 13.34,
+      "kvio_d2h_gbs": 35.22,
+      "d2h_speedup": 2.12,
+      "stock_h2d_ms": 29.64,
+      "kvio_h2d_ms": 13.18,
+      "kvio_h2d_gbs": 35.64,
+      "h2d_speedup": 2.25,
+      "byte_diffs": 0
+    },
+    {
+      "model_layout": "Qwen3-1.7B (28L, blk=32)",
+      "seq_len": 8192,
+      "num_layers": 28,
+      "page_kb": 128,
+      "pages_per_layer": 256,
+      "total_kv_mb": 896.0,
+      "stock_d2h_ms": 60.12,
+      "kvio_d2h_ms": 23.08,
+      "kvio_d2h_gbs": 40.7,
+      "d2h_speedup": 2.6,
+      "stock_h2d_ms": 59.84,
+      "kvio_h2d_ms": 23.54,
+      "kvio_h2d_gbs": 39.91,
+      "h2d_speedup": 2.54,
+      "byte_diffs": 0
+    },
+    {
+      "model_layout": "Qwen3-1.7B (28L, blk=32)",
+      "seq_len": 16384,
+      "num_layers": 28,
+      "page_kb": 128,
+      "pages_per_layer": 512,
+      "total_kv_mb": 1792.0,
+      "stock_d2h_ms": 122.14,
+      "kvio_d2h_ms": 42.23,
+      "kvio_d2h_gbs": 44.5,
+      "d2h_speedup": 2.89,
+      "stock_h2d_ms": 120.41,
+      "kvio_h2d_ms": 43.6,
+      "kvio_h2d_gbs": 43.1,
+      "h2d_speedup": 2.76,
+      "byte_diffs": 0
+    },
+    {
+      "model_layout": "Qwen3-1.7B (28L, blk=32)",
+      "seq_len": 32768,
+      "num_layers": 28,
+      "page_kb": 128,
+      "pages_per_layer": 1024,
+      "total_kv_mb": 3584.0,
+      "stock_d2h_ms": 242.74,
+      "kvio_d2h_ms": 81.03,
+      "kvio_d2h_gbs": 46.38,
+      "d2h_speedup": 3.0,
+      "stock_h2d_ms": 240.45,
+      "kvio_h2d_ms": 82.16,
+      "kvio_h2d_gbs": 45.74,
+      "h2d_speedup": 2.93,
+      "byte_diffs": 0
+    }
+  ],
+  "moe_48l_tp8_per_gpu_kv_offload": [
+    {
+      "model_layout": "48L-MoE TP=8 per-GPU (48L, 1 KVH, blk=32 -> 16KB/p)",
+      "seq_len": 16384,
+      "num_layers": 48,
+      "page_kb": 16,
+      "pages_per_layer": 512,
+      "total_kv_mb": 384.0,
+      "stock_d2h_ms": 203.66,
+      "kvio_d2h_ms": 13.53,
+      "kvio_d2h_gbs": 29.75,
+      "d2h_speedup": 15.05,
+      "stock_h2d_ms": 203.83,
+      "kvio_h2d_ms": 13.52,
+      "kvio_h2d_gbs": 29.78,
+      "h2d_speedup": 15.07,
+      "byte_diffs": 0
+    },
+    {
+      "model_layout": "48L-MoE TP=8 per-GPU (48L, 1 KVH, blk=32 -> 16KB/p)",
+      "seq_len": 32768,
+      "num_layers": 48,
+      "page_kb": 16,
+      "pages_per_layer": 1024,
+      "total_kv_mb": 768.0,
+      "stock_d2h_ms": 405.19,
+      "kvio_d2h_ms": 22.76,
+      "kvio_d2h_gbs": 35.38,
+      "d2h_speedup": 17.8,
+      "stock_h2d_ms": 408.78,
+      "kvio_h2d_ms": 22.7,
+      "kvio_h2d_gbs": 35.48,
+      "h2d_speedup": 18.01,
+      "byte_diffs": 0
+    },
+    {
+      "model_layout": "48L-MoE TP=8 per-GPU (48L, 1 KVH, blk=32 -> 16KB/p)",
+      "seq_len": 65536,
+      "num_layers": 48,
+      "page_kb": 16,
+      "pages_per_layer": 2048,
+      "total_kv_mb": 1536.0,
+      "stock_d2h_ms": 826.11,
+      "kvio_d2h_ms": 38.82,
+      "kvio_d2h_gbs": 41.49,
+      "d2h_speedup": 21.28,
+      "stock_h2d_ms": 835.25,
+      "kvio_h2d_ms": 40.05,
+      "kvio_h2d_gbs": 40.22,
+      "h2d_speedup": 20.86,
+      "byte_diffs": 0
+    }
+  ],
+  "qwen3_1_7b_cold_prefill": [
+    {
+      "seq_len": 4096,
+      "cold_prefill_ttft_ms": 378.23
+    },
+    {
+      "seq_len": 8192,
+      "cold_prefill_ttft_ms": 967.78
+    },
+    {
+      "seq_len": 16384,
+      "cold_prefill_ttft_ms": 2856.69
+    }
+  ],
+  "ttft_comparison": [
+    {
+      "seq_len": 4096,
+      "cold_prefill_ttft_ms": 378.23,
+      "stock_kv_reload_ms": 29.64,
+      "kvio_reload_ms": 13.18,
+      "ttft_speedup_vs_cold_prefill": 28.7,
+      "reload_speedup_vs_stock": 2.25
+    },
+    {
+      "seq_len": 8192,
+      "cold_prefill_ttft_ms": 967.78,
+      "stock_kv_reload_ms": 59.84,
+      "kvio_reload_ms": 23.54,
+      "ttft_speedup_vs_cold_prefill": 41.11,
+      "reload_speedup_vs_stock": 2.54
+    },
+    {
+      "seq_len": 16384,
+      "cold_prefill_ttft_ms": 2856.69,
+      "stock_kv_reload_ms": 120.41,
+      "kvio_reload_ms": 43.6,
+      "ttft_speedup_vs_cold_prefill": 65.52,
+      "reload_speedup_vs_stock": 2.76
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "timestamp": "2026-12-06T09:09:16Z",
+  "2gpu_intra_mpb": [
+    {
+      "size_kb": 4,
+      "bytes": 4096,
+      "mccl_us": 85.48,
+      "mccl_busbw_gbs": 0.05,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 18.75,
+      "best_p2p_busbw_gbs": 0.22,
+      "speedup_vs_mccl": 4.56,
+      "modes": {
+        "p2p_1shot": {
+          "us": 18.75,
+          "algbw_gbs": 0.22,
+          "busbw_gbs": 0.22
+        },
+        "p2p_2shot_kern": {
+          "us": 166.84,
+          "algbw_gbs": 0.02,
+          "busbw_gbs": 0.02
+        },
+        "p2p_2shot_dma": {
+          "us": 467.4,
+          "algbw_gbs": 0.01,
+          "busbw_gbs": 0.01
+        }
+      }
+    },
+    {
+      "size_kb": 16,
+      "bytes": 16384,
+      "mccl_us": 83.19,
+      "mccl_busbw_gbs": 0.2,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 62.97,
+      "best_p2p_busbw_gbs": 0.26,
+      "speedup_vs_mccl": 1.32,
+      "modes": {
+        "p2p_1shot": {
+          "us": 62.97,
+          "algbw_gbs": 0.26,
+          "busbw_gbs": 0.26
+        },
+        "p2p_2shot_kern": {
+          "us": 157.19,
+          "algbw_gbs": 0.1,
+          "busbw_gbs": 0.1
+        },
+        "p2p_2shot_dma": {
+          "us": 401.94,
+          "algbw_gbs": 0.04,
+          "busbw_gbs": 0.04
+        }
+      }
+    },
+    {
+      "size_kb": 64,
+      "bytes": 65536,
+      "mccl_us": 86.69,
+      "mccl_busbw_gbs": 0.76,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 16.26,
+      "best_p2p_busbw_gbs": 4.03,
+      "speedup_vs_mccl": 5.33,
+      "modes": {
+        "p2p_1shot": {
+          "us": 16.26,
+          "algbw_gbs": 4.03,
+          "busbw_gbs": 4.03
+        },
+        "p2p_2shot_kern": {
+          "us": 157.16,
+          "algbw_gbs": 0.42,
+          "busbw_gbs": 0.42
+        },
+        "p2p_2shot_dma": {
+          "us": 403.87,
+          "algbw_gbs": 0.16,
+          "busbw_gbs": 0.16
+        }
+      }
+    },
+    {
+      "size_kb": 256,
+      "bytes": 262144,
+      "mccl_us": 103.52,
+      "mccl_busbw_gbs": 2.53,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 18.95,
+      "best_p2p_busbw_gbs": 13.83,
+      "speedup_vs_mccl": 5.46,
+      "modes": {
+        "p2p_1shot": {
+          "us": 18.95,
+          "algbw_gbs": 13.83,
+          "busbw_gbs": 13.83
+        },
+        "p2p_2shot_kern": {
+          "us": 157.6,
+          "algbw_gbs": 1.66,
+          "busbw_gbs": 1.66
+        },
+        "p2p_2shot_dma": {
+          "us": 410.98,
+          "algbw_gbs": 0.64,
+          "busbw_gbs": 0.64
+        }
+      }
+    },
+    {
+      "size_kb": 1024,
+      "bytes": 1048576,
+      "mccl_us": 199.72,
+      "mccl_busbw_gbs": 5.25,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 39.47,
+      "best_p2p_busbw_gbs": 26.57,
+      "speedup_vs_mccl": 5.06,
+      "modes": {
+        "p2p_1shot": {
+          "us": 39.47,
+          "algbw_gbs": 26.57,
+          "busbw_gbs": 26.57
+        },
+        "p2p_2shot_kern": {
+          "us": 168.47,
+          "algbw_gbs": 6.22,
+          "busbw_gbs": 6.22
+        },
+        "p2p_2shot_dma": {
+          "us": 441.64,
+          "algbw_gbs": 2.37,
+          "busbw_gbs": 2.37
+        }
+      }
+    },
+    {
+      "size_kb": 4096,
+      "bytes": 4194304,
+      "mccl_us": 572.12,
+      "mccl_busbw_gbs": 7.33,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 116.24,
+      "best_p2p_busbw_gbs": 36.08,
+      "speedup_vs_mccl": 4.92,
+      "modes": {
+        "p2p_1shot": {
+          "us": 116.24,
+          "algbw_gbs": 36.08,
+          "busbw_gbs": 36.08
+        },
+        "p2p_2shot_kern": {
+          "us": 227.02,
+          "algbw_gbs": 18.48,
+          "busbw_gbs": 18.48
+        },
+        "p2p_2shot_dma": {
+          "us": 564.39,
+          "algbw_gbs": 7.43,
+          "busbw_gbs": 7.43
+        }
+      }
+    },
+    {
+      "size_kb": 16384,
+      "bytes": 16777216,
+      "mccl_us": 2133.9,
+      "mccl_busbw_gbs": 7.86,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 446.02,
+      "best_p2p_busbw_gbs": 37.62,
+      "speedup_vs_mccl": 4.78,
+      "modes": {
+        "p2p_1shot": {
+          "us": 446.02,
+          "algbw_gbs": 37.62,
+          "busbw_gbs": 37.62
+        },
+        "p2p_2shot_kern": {
+          "us": 574.55,
+          "algbw_gbs": 29.2,
+          "busbw_gbs": 29.2
+        },
+        "p2p_2shot_dma": {
+          "us": 920.6,
+          "algbw_gbs": 18.22,
+          "busbw_gbs": 18.22
+        }
+      }
+    },
+    {
+      "size_kb": 65536,
+      "bytes": 67108864,
+      "mccl_us": 8224.13,
+      "mccl_busbw_gbs": 8.16,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 1764.88,
+      "best_p2p_busbw_gbs": 38.02,
+      "speedup_vs_mccl": 4.66,
+      "modes": {
+        "p2p_1shot": {
+          "us": 1764.88,
+          "algbw_gbs": 38.02,
+          "busbw_gbs": 38.02
+        },
+        "p2p_2shot_kern": {
+          "us": 1977.98,
+          "algbw_gbs": 33.93,
+          "busbw_gbs": 33.93
+        },
+        "p2p_2shot_dma": {
+          "us": 2581.05,
+          "algbw_gbs": 26.0,
+          "busbw_gbs": 26.0
+        }
+      }
+    }
+  ],
+  "4gpu_intra_mpb": [
+    {
+      "size_kb": 4,
+      "bytes": 4096,
+      "mccl_us": 112.19,
+      "mccl_busbw_gbs": 0.05,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 29.99,
+      "best_p2p_busbw_gbs": 0.2,
+      "speedup_vs_mccl": 3.74,
+      "modes": {
+        "p2p_1shot": {
+          "us": 29.99,
+          "algbw_gbs": 0.14,
+          "busbw_gbs": 0.2
+        },
+        "p2p_2shot_kern": {
+          "us": 170.84,
+          "algbw_gbs": 0.02,
+          "busbw_gbs": 0.04
+        },
+        "p2p_2shot_dma": {
+          "us": 1387.22,
+          "algbw_gbs": 0.0,
+          "busbw_gbs": 0.0
+        }
+      }
+    },
+    {
+      "size_kb": 16,
+      "bytes": 16384,
+      "mccl_us": 109.37,
+      "mccl_busbw_gbs": 0.22,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 23.51,
+      "best_p2p_busbw_gbs": 1.05,
+      "speedup_vs_mccl": 4.65,
+      "modes": {
+        "p2p_1shot": {
+          "us": 23.51,
+          "algbw_gbs": 0.7,
+          "busbw_gbs": 1.05
+        },
+        "p2p_2shot_kern": {
+          "us": 269.77,
+          "algbw_gbs": 0.06,
+          "busbw_gbs": 0.09
+        },
+        "p2p_2shot_dma": {
+          "us": 1362.49,
+          "algbw_gbs": 0.01,
+          "busbw_gbs": 0.02
+        }
+      }
+    },
+    {
+      "size_kb": 64,
+      "bytes": 65536,
+      "mccl_us": 114.46,
+      "mccl_busbw_gbs": 0.86,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 25.02,
+      "best_p2p_busbw_gbs": 3.93,
+      "speedup_vs_mccl": 4.57,
+      "modes": {
+        "p2p_1shot": {
+          "us": 25.02,
+          "algbw_gbs": 2.62,
+          "busbw_gbs": 3.93
+        },
+        "p2p_2shot_kern": {
+          "us": 273.83,
+          "algbw_gbs": 0.24,
+          "busbw_gbs": 0.36
+        },
+        "p2p_2shot_dma": {
+          "us": 1454.46,
+          "algbw_gbs": 0.05,
+          "busbw_gbs": 0.07
+        }
+      }
+    },
+    {
+      "size_kb": 256,
+      "bytes": 262144,
+      "mccl_us": 133.53,
+      "mccl_busbw_gbs": 2.94,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 36.67,
+      "best_p2p_busbw_gbs": 10.72,
+      "speedup_vs_mccl": 3.64,
+      "modes": {
+        "p2p_1shot": {
+          "us": 36.67,
+          "algbw_gbs": 7.15,
+          "busbw_gbs": 10.72
+        },
+        "p2p_2shot_kern": {
+          "us": 390.69,
+          "algbw_gbs": 0.67,
+          "busbw_gbs": 1.01
+        },
+        "p2p_2shot_dma": {
+          "us": 1426.44,
+          "algbw_gbs": 0.18,
+          "busbw_gbs": 0.28
+        }
+      }
+    },
+    {
+      "size_kb": 1024,
+      "bytes": 1048576,
+      "mccl_us": 269.42,
+      "mccl_busbw_gbs": 5.84,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 124.34,
+      "best_p2p_busbw_gbs": 12.65,
+      "speedup_vs_mccl": 2.17,
+      "modes": {
+        "p2p_1shot": {
+          "us": 124.34,
+          "algbw_gbs": 8.43,
+          "busbw_gbs": 12.65
+        },
+        "p2p_2shot_kern": {
+          "us": 330.26,
+          "algbw_gbs": 3.18,
+          "busbw_gbs": 4.76
+        },
+        "p2p_2shot_dma": {
+          "us": 1494.39,
+          "algbw_gbs": 0.7,
+          "busbw_gbs": 1.05
+        }
+      }
+    },
+    {
+      "size_kb": 4096,
+      "bytes": 4194304,
+      "mccl_us": 773.23,
+      "mccl_busbw_gbs": 8.14,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 371.45,
+      "best_p2p_busbw_gbs": 16.94,
+      "speedup_vs_mccl": 2.08,
+      "modes": {
+        "p2p_1shot": {
+          "us": 428.06,
+          "algbw_gbs": 9.8,
+          "busbw_gbs": 14.7
+        },
+        "p2p_2shot_kern": {
+          "us": 371.45,
+          "algbw_gbs": 11.29,
+          "busbw_gbs": 16.94
+        },
+        "p2p_2shot_dma": {
+          "us": 1687.47,
+          "algbw_gbs": 2.49,
+          "busbw_gbs": 3.73
+        }
+      }
+    },
+    {
+      "size_kb": 16384,
+      "bytes": 16777216,
+      "mccl_us": 3118.36,
+      "mccl_busbw_gbs": 8.07,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 1097.35,
+      "best_p2p_busbw_gbs": 22.93,
+      "speedup_vs_mccl": 2.84,
+      "modes": {
+        "p2p_1shot": {
+          "us": 1563.31,
+          "algbw_gbs": 10.73,
+          "busbw_gbs": 16.1
+        },
+        "p2p_2shot_kern": {
+          "us": 1097.35,
+          "algbw_gbs": 15.29,
+          "busbw_gbs": 22.93
+        },
+        "p2p_2shot_dma": {
+          "us": 2772.46,
+          "algbw_gbs": 6.05,
+          "busbw_gbs": 9.08
+        }
+      }
+    },
+    {
+      "size_kb": 65536,
+      "bytes": 67108864,
+      "mccl_us": 12179.88,
+      "mccl_busbw_gbs": 8.26,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 4082.02,
+      "best_p2p_busbw_gbs": 24.66,
+      "speedup_vs_mccl": 2.98,
+      "modes": {
+        "p2p_1shot": {
+          "us": 6185.98,
+          "algbw_gbs": 10.85,
+          "busbw_gbs": 16.27
+        },
+        "p2p_2shot_kern": {
+          "us": 4082.02,
+          "algbw_gbs": 16.44,
+          "busbw_gbs": 24.66
+        },
+        "p2p_2shot_dma": {
+          "us": 5793.19,
+          "algbw_gbs": 11.58,
+          "busbw_gbs": 17.38
+        }
+      }
+    }
+  ],
+  "8gpu_full_node": [
+    {
+      "size_kb": 4,
+      "bytes": 4096,
+      "mccl_us": 138.75,
+      "mccl_busbw_gbs": 0.05,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 54.37,
+      "best_p2p_busbw_gbs": 0.13,
+      "speedup_vs_mccl": 2.55,
+      "modes": {
+        "p2p_1shot": {
+          "us": 54.37,
+          "algbw_gbs": 0.08,
+          "busbw_gbs": 0.13
+        },
+        "p2p_2shot_kern": {
+          "us": 392.72,
+          "algbw_gbs": 0.01,
+          "busbw_gbs": 0.02
+        },
+        "p2p_2shot_dma": {
+          "us": 3738.09,
+          "algbw_gbs": 0.0,
+          "busbw_gbs": 0.0
+        }
+      }
+    },
+    {
+      "size_kb": 16,
+      "bytes": 16384,
+      "mccl_us": 148.54,
+      "mccl_busbw_gbs": 0.19,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 38.83,
+      "best_p2p_busbw_gbs": 0.74,
+      "speedup_vs_mccl": 3.83,
+      "modes": {
+        "p2p_1shot": {
+          "us": 38.83,
+          "algbw_gbs": 0.42,
+          "busbw_gbs": 0.74
+        },
+        "p2p_2shot_kern": {
+          "us": 427.32,
+          "algbw_gbs": 0.04,
+          "busbw_gbs": 0.07
+        },
+        "p2p_2shot_dma": {
+          "us": 3640.11,
+          "algbw_gbs": 0.0,
+          "busbw_gbs": 0.01
+        }
+      }
+    },
+    {
+      "size_kb": 64,
+      "bytes": 65536,
+      "mccl_us": 149.89,
+      "mccl_busbw_gbs": 0.77,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 50.33,
+      "best_p2p_busbw_gbs": 2.28,
+      "speedup_vs_mccl": 2.98,
+      "modes": {
+        "p2p_1shot": {
+          "us": 50.33,
+          "algbw_gbs": 1.3,
+          "busbw_gbs": 2.28
+        },
+        "p2p_2shot_kern": {
+          "us": 354.2,
+          "algbw_gbs": 0.19,
+          "busbw_gbs": 0.32
+        },
+        "p2p_2shot_dma": {
+          "us": 3537.05,
+          "algbw_gbs": 0.02,
+          "busbw_gbs": 0.03
+        }
+      }
+    },
+    {
+      "size_kb": 256,
+      "bytes": 262144,
+      "mccl_us": 172.91,
+      "mccl_busbw_gbs": 2.65,
+      "best_p2p_mode": "p2p_1shot",
+      "best_p2p_us": 179.49,
+      "best_p2p_busbw_gbs": 2.56,
+      "speedup_vs_mccl": 0.96,
+      "modes": {
+        "p2p_1shot": {
+          "us": 179.49,
+          "algbw_gbs": 1.46,
+          "busbw_gbs": 2.56
+        },
+        "p2p_2shot_kern": {
+          "us": 541.57,
+          "algbw_gbs": 0.48,
+          "busbw_gbs": 0.85
+        },
+        "p2p_2shot_dma": {
+          "us": 3510.83,
+          "algbw_gbs": 0.07,
+          "busbw_gbs": 0.13
+        }
+      }
+    },
+    {
+      "size_kb": 1024,
+      "bytes": 1048576,
+      "mccl_us": 376.39,
+      "mccl_busbw_gbs": 4.88,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 320.97,
+      "best_p2p_busbw_gbs": 5.72,
+      "speedup_vs_mccl": 1.17,
+      "modes": {
+        "p2p_1shot": {
+          "us": 739.7,
+          "algbw_gbs": 1.42,
+          "busbw_gbs": 2.48
+        },
+        "p2p_2shot_kern": {
+          "us": 320.97,
+          "algbw_gbs": 3.27,
+          "busbw_gbs": 5.72
+        },
+        "p2p_2shot_dma": {
+          "us": 3540.08,
+          "algbw_gbs": 0.3,
+          "busbw_gbs": 0.52
+        }
+      }
+    },
+    {
+      "size_kb": 4096,
+      "bytes": 4194304,
+      "mccl_us": 1181.65,
+      "mccl_busbw_gbs": 6.21,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 963.63,
+      "best_p2p_busbw_gbs": 7.62,
+      "speedup_vs_mccl": 1.23,
+      "modes": {
+        "p2p_1shot": {
+          "us": 2966.76,
+          "algbw_gbs": 1.41,
+          "busbw_gbs": 2.47
+        },
+        "p2p_2shot_kern": {
+          "us": 963.63,
+          "algbw_gbs": 4.35,
+          "busbw_gbs": 7.62
+        },
+        "p2p_2shot_dma": {
+          "us": 4260.54,
+          "algbw_gbs": 0.98,
+          "busbw_gbs": 1.72
+        }
+      }
+    },
+    {
+      "size_kb": 16384,
+      "bytes": 16777216,
+      "mccl_us": 5073.88,
+      "mccl_busbw_gbs": 5.79,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 3486.16,
+      "best_p2p_busbw_gbs": 8.42,
+      "speedup_vs_mccl": 1.46,
+      "modes": {
+        "p2p_1shot": {
+          "us": 11356.74,
+          "algbw_gbs": 1.48,
+          "busbw_gbs": 2.59
+        },
+        "p2p_2shot_kern": {
+          "us": 3486.16,
+          "algbw_gbs": 4.81,
+          "busbw_gbs": 8.42
+        },
+        "p2p_2shot_dma": {
+          "us": 6586.67,
+          "algbw_gbs": 2.55,
+          "busbw_gbs": 4.46
+        }
+      }
+    },
+    {
+      "size_kb": 65536,
+      "bytes": 67108864,
+      "mccl_us": 20026.26,
+      "mccl_busbw_gbs": 5.86,
+      "best_p2p_mode": "p2p_2shot_kern",
+      "best_p2p_us": 13861.15,
+      "best_p2p_busbw_gbs": 8.47,
+      "speedup_vs_mccl": 1.44,
+      "modes": {
+        "p2p_1shot": {
+          "us": 51822.38,
+          "algbw_gbs": 1.29,
+          "busbw_gbs": 2.27
+        },
+        "p2p_2shot_kern": {
+          "us": 13861.15,
+          "algbw_gbs": 4.84,
+          "busbw_gbs": 8.47
+        },
+        "p2p_2shot_dma": {
+          "us": 18487.76,
+          "algbw_gbs": 3.63,
+          "busbw_gbs": 6.35
+        }
+      }
+    }
+  ]
+}
