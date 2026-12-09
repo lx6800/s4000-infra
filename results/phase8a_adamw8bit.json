@@ -1,0 +1,70 @@
+{
+  "benchmark": "phase8a_adamw8bit",
+  "device": "MTT S4000",
+  "optimizer_state_vram_compression": 3.94,
+  "qwen3_8b_optimizer_state_gib": {
+    "fp32_adamw": 59.6,
+    "s4000_8bit_adamw": 15.13
+  },
+  "max_speedup_fused_fp32": 3.88,
+  "max_speedup_8bit_fp32": 2.75,
+  "max_speedup_8bit_bf16sr": 2.74,
+  "convergence_100steps": {
+    "steps": 100,
+    "pytorch_fp32_final_loss": 1.4e-05,
+    "s4000_8bit_fp32_final_loss": 1.4e-05,
+    "s4000_8bit_bf16sr_final_loss": 3.7e-05,
+    "loss_gap_8bit_fp32": 0.0,
+    "loss_gap_8bit_bf16sr": 2.3e-05
+  },
+  "results": [
+    {
+      "name": "Attn_16M",
+      "numel": 16777216,
+      "pytorch_eager_us": 2719.2,
+      "fused_fp32_us": 728.4,
+      "fused_fp32_speedup": 3.73,
+      "fused_fp32_gbps": 644.9,
+      "fused_fp32_max_err": 5e-07,
+      "adamw8bit_fp32_us": 999.6,
+      "adamw8bit_fp32_speedup": 2.72,
+      "adamw8bit_fp32_gbps": 269.6,
+      "adamw8bit_fp32_step1_err": 5e-07,
+      "adamw8bit_bf16sr_us": 1000.5,
+      "adamw8bit_bf16sr_speedup": 2.72,
+      "adamw8bit_bf16sr_gbps": 168.7
+    },
+    {
+      "name": "MLP_64M",
+      "numel": 67108864,
+      "pytorch_eager_us": 10747.3,
+      "fused_fp32_us": 2772.0,
+      "fused_fp32_speedup": 3.88,
+      "fused_fp32_gbps": 677.9,
+      "fused_fp32_max_err": 5e-07,
+      "adamw8bit_fp32_us": 3909.5,
+      "adamw8bit_fp32_speedup": 2.75,
+      "adamw8bit_fp32_gbps": 275.7,
+      "adamw8bit_fp32_step1_err": 5e-07,
+      "adamw8bit_bf16sr_us": 3916.6,
+      "adamw8bit_bf16sr_speedup": 2.74,
+      "adamw8bit_bf16sr_gbps": 172.4
+    },
+    {
+      "name": "Shard_128M",
+      "numel": 134217728,
+      "pytorch_eager_us": 21329.5,
+      "fused_fp32_us": 5554.9,
+      "fused_fp32_speedup": 3.84,
+      "fused_fp32_gbps": 676.5,
+      "fused_fp32_max_err": 5e-07,
+      "adamw8bit_fp32_us": 7769.8,
+      "adamw8bit_fp32_speedup": 2.75,
+      "adamw8bit_fp32_gbps": 277.5,
+      "adamw8bit_fp32_step1_err": 5e-07,
+      "adamw8bit_bf16sr_us": 7801.6,
+      "adamw8bit_bf16sr_speedup": 2.73,
+      "adamw8bit_bf16sr_gbps": 173.1
+    }
+  ]
+}

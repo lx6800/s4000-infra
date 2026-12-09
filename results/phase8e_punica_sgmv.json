@@ -1,0 +1,72 @@
+{
+  "benchmark": "phase8e_punica_sgmv",
+  "device": "MTT S4000",
+  "max_speedup": 450.59,
+  "results": [
+    {
+      "config": "BS16_16LoRA_R16_4096",
+      "T": 16,
+      "num_adapters": 16,
+      "rank": 16,
+      "K": 4096,
+      "N": 4096,
+      "eager_us": 12732.2,
+      "punica_s4000_us": 52.8,
+      "speedup": 241.09,
+      "cosine_sim": 0.999995,
+      "max_abs_err": 0.00781
+    },
+    {
+      "config": "BS32_32LoRA_R16_4096",
+      "T": 32,
+      "num_adapters": 32,
+      "rank": 16,
+      "K": 4096,
+      "N": 4096,
+      "eager_us": 25157.5,
+      "punica_s4000_us": 55.8,
+      "speedup": 450.59,
+      "cosine_sim": 0.999995,
+      "max_abs_err": 0.01562
+    },
+    {
+      "config": "BS64_32LoRA_R32_5120",
+      "T": 64,
+      "num_adapters": 32,
+      "rank": 32,
+      "K": 5120,
+      "N": 5120,
+      "eager_us": 26515.1,
+      "punica_s4000_us": 111.4,
+      "speedup": 237.95,
+      "cosine_sim": 0.999995,
+      "max_abs_err": 0.00781
+    },
+    {
+      "config": "BS64_64LoRA_R16_4096",
+      "T": 64,
+      "num_adapters": 64,
+      "rank": 16,
+      "K": 4096,
+      "N": 12288,
+      "eager_us": 50914.8,
+      "punica_s4000_us": 123.3,
+      "speedup": 412.87,
+      "cosine_sim": 0.999995,
+      "max_abs_err": 0.01562
+    },
+    {
+      "config": "BS128_32LoRA_R64_4096",
+      "T": 128,
+      "num_adapters": 32,
+      "rank": 64,
+      "K": 4096,
+      "N": 4096,
+      "eager_us": 26248.2,
+      "punica_s4000_us": 280.0,
+      "speedup": 93.74,
+      "cosine_sim": 0.999995,
+      "max_abs_err": 0.01562
+    }
+  ]
+}

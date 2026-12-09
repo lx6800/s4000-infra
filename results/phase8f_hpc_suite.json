@@ -1,0 +1,102 @@
+{
+  "benchmark": "phase8f_hpc_suite",
+  "device": "MTT S4000",
+  "peak_stencil_gbps": 231.8,
+  "peak_stencil_speedup": 6.41,
+  "peak_nbody_tflops": 3.09,
+  "peak_nbody_ginteractions_per_sec": 154.5,
+  "stencil_results": [
+    {
+      "grid_dim": 128,
+      "eager_ms": 0.55,
+      "s4000_ms": 0.229,
+      "speedup": 2.4,
+      "gcells_per_sec": 8.74,
+      "effective_gddr6_gbps": 73.3,
+      "max_abs_err": 2.38e-07
+    },
+    {
+      "grid_dim": 256,
+      "eager_ms": 3.871,
+      "s4000_ms": 0.637,
+      "speedup": 6.08,
+      "gcells_per_sec": 25.73,
+      "effective_gddr6_gbps": 210.8,
+      "max_abs_err": 2.38e-07
+    },
+    {
+      "grid_dim": 384,
+      "eager_ms": 13.583,
+      "s4000_ms": 2.167,
+      "speedup": 6.27,
+      "gcells_per_sec": 25.72,
+      "effective_gddr6_gbps": 209.0,
+      "max_abs_err": 2.38e-07
+    },
+    {
+      "grid_dim": 512,
+      "eager_ms": 29.688,
+      "s4000_ms": 4.631,
+      "speedup": 6.41,
+      "gcells_per_sec": 28.64,
+      "effective_gddr6_gbps": 231.8,
+      "max_abs_err": 2.38e-07
+    }
+  ],
+  "nbody_results": [
+    {
+      "num_bodies": 4096,
+      "eager_ms": 4.72,
+      "s4000_ms": 1.48,
+      "speedup": 3.2,
+      "ginteractions_per_sec": 11.3,
+      "fp32_tflops": 0.23,
+      "rel_err": 9.61e-07
+    },
+    {
+      "num_bodies": 8192,
+      "eager_ms": 18.32,
+      "s4000_ms": 3.05,
+      "speedup": 6.0,
+      "ginteractions_per_sec": 22.0,
+      "fp32_tflops": 0.44,
+      "rel_err": 1.34e-06
+    },
+    {
+      "num_bodies": 16384,
+      "eager_ms": null,
+      "s4000_ms": 6.31,
+      "speedup": null,
+      "ginteractions_per_sec": 42.5,
+      "fp32_tflops": 0.85,
+      "rel_err": null
+    },
+    {
+      "num_bodies": 32768,
+      "eager_ms": null,
+      "s4000_ms": 13.38,
+      "speedup": null,
+      "ginteractions_per_sec": 80.2,
+      "fp32_tflops": 1.6,
+      "rel_err": null
+    },
+    {
+      "num_bodies": 65536,
+      "eager_ms": null,
+      "s4000_ms": 29.38,
+      "speedup": null,
+      "ginteractions_per_sec": 146.2,
+      "fp32_tflops": 2.92,
+      "rel_err": null
+    },
+    {
+      "num_bodies": 131072,
+      "eager_ms": null,
+      "s4000_ms": 111.17,
+      "speedup": null,
+      "ginteractions_per_sec": 154.5,
+      "fp32_tflops": 3.09,
+      "rel_err": null
+    }
+  ]
+}

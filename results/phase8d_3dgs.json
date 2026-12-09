@@ -1,0 +1,35 @@
+{
+  "benchmark": "phase8d_3dgs",
+  "device": "MTT S4000",
+  "rendered_image": "docs/assets/s4000_3dgs_1080p.png",
+  "peak_1080p_fps": 343.5,
+  "results": [
+    {
+      "num_gaussians": 50000,
+      "width": 1920,
+      "height": 1080,
+      "tile_pairs": 540998,
+      "frame_ms": 2.91,
+      "fps": 343.5,
+      "mega_gaussians_per_sec": 17.18
+    },
+    {
+      "num_gaussians": 120000,
+      "width": 1920,
+      "height": 1080,
+      "tile_pairs": 1297694,
+      "frame_ms": 6.06,
+      "fps": 164.9,
+      "mega_gaussians_per_sec": 19.79
+    },
+    {
+      "num_gaussians": 250000,
+      "width": 1920,
+      "height": 1080,
+      "tile_pairs": 2701637,
+      "frame_ms": 11.0,
+      "fps": 90.9,
+      "mega_gaussians_per_sec": 22.72
+    }
+  ]
+}
