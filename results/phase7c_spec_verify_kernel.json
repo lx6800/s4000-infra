@@ -1,0 +1,75 @@
+{
+  "benchmark": "phase7c_spec_verify_kernel",
+  "device": "MTT S4000",
+  "vocab_size": 151936,
+  "max_greedy_speedup": 2.31,
+  "max_rejection_speedup": 1.89,
+  "all_exact_match": true,
+  "results": [
+    {
+      "B": 1,
+      "K": 2,
+      "V": 151936,
+      "greedy_eager_us": 192.1,
+      "greedy_fused_us": 83.2,
+      "greedy_speedup": 2.31,
+      "greedy_exact_match": true,
+      "rejection_eager_us": 322.2,
+      "rejection_fused_us": 214.8,
+      "rejection_speedup": 1.5,
+      "rejection_exact_match": true
+    },
+    {
+      "B": 1,
+      "K": 4,
+      "V": 151936,
+      "greedy_eager_us": 190.1,
+      "greedy_fused_us": 84.3,
+      "greedy_speedup": 2.26,
+      "greedy_exact_match": true,
+      "rejection_eager_us": 338.1,
+      "rejection_fused_us": 216.4,
+      "rejection_speedup": 1.56,
+      "rejection_exact_match": true
+    },
+    {
+      "B": 1,
+      "K": 8,
+      "V": 151936,
+      "greedy_eager_us": 184.3,
+      "greedy_fused_us": 84.5,
+      "greedy_speedup": 2.18,
+      "greedy_exact_match": true,
+      "rejection_eager_us": 341.9,
+      "rejection_fused_us": 216.4,
+      "rejection_speedup": 1.58,
+      "rejection_exact_match": true
+    },
+    {
+      "B": 4,
+      "K": 2,
+      "V": 151936,
+      "greedy_eager_us": 185.6,
+      "greedy_fused_us": 85.3,
+      "greedy_speedup": 2.17,
+      "greedy_exact_match": true,
+      "rejection_eager_us": 346.6,
+      "rejection_fused_us": 216.6,
+      "rejection_speedup": 1.6,
+      "rejection_exact_match": true
+    },
+    {
+      "B": 4,
+      "K": 4,
+      "V": 151936,
+      "greedy_eager_us": 188.9,
+      "greedy_fused_us": 84.9,
+      "greedy_speedup": 2.22,
+      "greedy_exact_match": true,
+      "rejection_eager_us": 410.8,
+      "rejection_fused_us": 217.5,
+      "rejection_speedup": 1.89,
+      "rejection_exact_match": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "benchmark": "phase7d_dit_int8",
+  "device": "MTT S4000",
+  "results": [
+    {
+      "config": "Wan2.2_480p_4096x3072",
+      "T": 4096,
+      "H": 3072,
+      "num_heads": 24,
+      "head_dim": 128,
+      "adaln_int8": {
+        "eager_us": 1803.0,
+        "fused_us": 184.8,
+        "speedup": 9.76,
+        "cosine_sim": 1.0,
+        "scale_rel_err": 3e-07
+      },
+      "gate_res_adaln_int8": {
+        "eager_us": 2512.9,
+        "fused_us": 238.7,
+        "speedup": 10.53,
+        "cosine_sim": 0.999975,
+        "residual_max_diff": 0.0
+      },
+      "dit_rope_3d_qk": {
+        "eager_us": 14380.3,
+        "fused_us": 223.0,
+        "speedup": 64.49,
+        "max_abs_err": 0.01562
+      },
+      "combined_non_gemm_block_speedup": 28.92,
+      "saved_ms_per_30layer_step": 541.49
+    },
+    {
+      "config": "Wan2.2_720p_16384x3072",
+      "T": 16384,
+      "H": 3072,
+      "num_heads": 24,
+      "head_dim": 128,
+      "adaln_int8": {
+        "eager_us": 6540.7,
+        "fused_us": 636.3,
+        "speedup": 10.28,
+        "cosine_sim": 1.0,
+        "scale_rel_err": 3e-07
+      },
+      "gate_res_adaln_int8": {
+        "eager_us": 9243.9,
+        "fused_us": 806.1,
+        "speedup": 11.47,
+        "cosine_sim": 0.999975,
+        "residual_max_diff": 0.0
+      },
+      "dit_rope_3d_qk": {
+        "eager_us": 56387.1,
+        "fused_us": 911.5,
+        "speedup": 61.86,
+        "max_abs_err": 0.01562
+      },
+      "combined_non_gemm_block_speedup": 30.66,
+      "saved_ms_per_30layer_step": 2094.53
+    },
+    {
+      "config": "Wan2.2_14B_8192x5120",
+      "T": 8192,
+      "H": 5120,
+      "num_heads": 40,
+      "head_dim": 128,
+      "adaln_int8": {
+        "eager_us": 5450.4,
+        "fused_us": 655.4,
+        "speedup": 8.32,
+        "cosine_sim": 1.0,
+        "scale_rel_err": 4e-07
+      },
+      "gate_res_adaln_int8": {
+        "eager_us": 7712.8,
+        "fused_us": 857.1,
+        "speedup": 9.0,
+        "cosine_sim": 0.999973,
+        "residual_max_diff": 0.0
+      },
+      "dit_rope_3d_qk": {
+        "eager_us": 46993.7,
+        "fused_us": 689.5,
+        "speedup": 68.16,
+        "max_abs_err": 0.01562
+      },
+      "combined_non_gemm_block_speedup": 27.32,
+      "saved_ms_per_30layer_step": 1738.64
+    }
+  ]
+}

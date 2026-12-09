@@ -1,0 +1,86 @@
+{
+  "benchmark": "phase7b_int8_kv_128k",
+  "device": "MTT S4000",
+  "config": {
+    "num_q_heads": 32,
+    "num_kv_heads": 8,
+    "gqa_ratio": 4,
+    "head_dim": 128,
+    "block_size": 32,
+    "layers_reference": 36
+  },
+  "results": [
+    {
+      "seq_len": 4096,
+      "best_splits": 32,
+      "quant_scatter_1tok_us": 13.38,
+      "decode_attn_1layer_us": 160.05,
+      "effective_gddr6_gbps": 54.05,
+      "est_36l_attn_only_ms": 6.24,
+      "est_36l_attn_only_tps": 160.2,
+      "cosine_sim_vs_exact_fp32": 0.999955,
+      "kv_vram_compression": 1.939,
+      "int8_kv_36l_gib": 0.29,
+      "bf16_kv_36l_gib": 0.56
+    },
+    {
+      "seq_len": 16384,
+      "best_splits": 32,
+      "quant_scatter_1tok_us": 14.54,
+      "decode_attn_1layer_us": 414.76,
+      "effective_gddr6_gbps": 83.43,
+      "est_36l_attn_only_ms": 15.45,
+      "est_36l_attn_only_tps": 64.7,
+      "cosine_sim_vs_exact_fp32": 0.999958,
+      "kv_vram_compression": 1.939,
+      "int8_kv_36l_gib": 1.16,
+      "bf16_kv_36l_gib": 2.25
+    },
+    {
+      "seq_len": 32768,
+      "best_splits": 128,
+      "quant_scatter_1tok_us": 14.7,
+      "decode_attn_1layer_us": 727.5,
+      "effective_gddr6_gbps": 95.13,
+      "est_36l_attn_only_ms": 26.72,
+      "est_36l_attn_only_tps": 37.4,
+      "cosine_sim_vs_exact_fp32": 0.999955,
+      "kv_vram_compression": 1.939,
+      "int8_kv_36l_gib": 2.32,
+      "bf16_kv_36l_gib": 4.5
+    },
+    {
+      "seq_len": 65536,
+      "best_splits": 128,
+      "quant_scatter_1tok_us": 14.56,
+      "decode_attn_1layer_us": 1231.84,
+      "effective_gddr6_gbps": 112.36,
+      "est_36l_attn_only_ms": 44.87,
+      "est_36l_attn_only_tps": 22.3,
+      "cosine_sim_vs_exact_fp32": 0.999958,
+      "kv_vram_compression": 1.939,
+      "int8_kv_36l_gib": 4.64,
+      "bf16_kv_36l_gib": 9.0
+    },
+    {
+      "seq_len": 131072,
+      "best_splits": 128,
+      "quant_scatter_1tok_us": 14.57,
+      "decode_attn_1layer_us": 2233.12,
+      "effective_gddr6_gbps": 123.96,
+      "est_36l_attn_only_ms": 80.92,
+      "est_36l_attn_only_tps": 12.4,
+      "cosine_sim_vs_exact_fp32": 0.999955,
+      "kv_vram_compression": 1.939,
+      "int8_kv_36l_gib": 9.28,
+      "bf16_kv_36l_gib": 18.0
+    }
+  ],
+  "stress_test_128k": {
+    "seq_len": 131072,
+    "steps": 500,
+    "total_seconds": 1.135,
+    "avg_step_ms": 2.27,
+    "nan_or_inf_errors": 0
+  }
+}

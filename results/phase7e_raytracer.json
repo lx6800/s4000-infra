@@ -1,0 +1,93 @@
+{
+  "benchmark": "phase7e_raytracer",
+  "device": "MTT S4000",
+  "sharding": "interleaved_scanlines_async_multi_gpu",
+  "hq_render": {
+    "path": "docs/assets/s4000_raytrace_1080p.png",
+    "num_gpus": 3,
+    "spp": 256,
+    "time_ms": 380.43,
+    "total_rays": 1359804807,
+    "mrays_per_sec": 3574.37
+  },
+  "results": [
+    {
+      "num_gpus": 1,
+      "gpu_ids": [
+        2
+      ],
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "max_bounces": 8,
+      "time_ms": 71.66,
+      "total_rays": 84984940,
+      "mrays_per_sec": 1185.91,
+      "fps": 13.954,
+      "scaling_vs_1gpu": 1.0
+    },
+    {
+      "num_gpus": 1,
+      "gpu_ids": [
+        2
+      ],
+      "width": 1920,
+      "height": 1080,
+      "spp": 64,
+      "max_bounces": 8,
+      "time_ms": 278.6,
+      "total_rays": 339962158,
+      "mrays_per_sec": 1220.25,
+      "fps": 3.589,
+      "scaling_vs_1gpu": 1.0
+    },
+    {
+      "num_gpus": 1,
+      "gpu_ids": [
+        2
+      ],
+      "width": 1920,
+      "height": 1080,
+      "spp": 256,
+      "max_bounces": 8,
+      "time_ms": 1107.92,
+      "total_rays": 1359804807,
+      "mrays_per_sec": 1227.35,
+      "fps": 0.903,
+      "scaling_vs_1gpu": 1.0
+    },
+    {
+      "num_gpus": 2,
+      "gpu_ids": [
+        2,
+        0
+      ],
+      "width": 1920,
+      "height": 1080,
+      "spp": 64,
+      "max_bounces": 8,
+      "time_ms": 142.34,
+      "total_rays": 339962158,
+      "mrays_per_sec": 2388.31,
+      "fps": 7.025,
+      "scaling_vs_1gpu": 1.957
+    },
+    {
+      "num_gpus": 3,
+      "gpu_ids": [
+        2,
+        0,
+        1
+      ],
+      "width": 1920,
+      "height": 1080,
+      "spp": 64,
+      "max_bounces": 8,
+      "time_ms": 95.75,
+      "total_rays": 339962158,
+      "mrays_per_sec": 3550.39,
+      "fps": 10.443,
+      "scaling_vs_1gpu": 2.91
+    }
+  ]
+}

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "s4000-opt"
-version = "0.1.0"
-description = "Open-source inference & systems infra for 8x Moore Threads MTT S4000 (MUSA mp_22)"
+version = "0.2.0"
+description = "Open-source inference, quantization, DiT, raytracing & systems infra for Moore Threads MTT S4000 (MUSA mp_22)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
